@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Starry Caveat Icon Pack</string>
+    <string name="theme_title">Starry Caveat Icon Pack</string>
+    <string name="theme_description">167 hand-drawn Caveat Light &amp; Night icons plus Creative Stretched Mode tiles for Realme UI &amp; ColorOS.</string>
+    <string name="theme_author">Tahir Labs</string>
+    <string name="widget_clock_label">Starry Clock (1x2)</string>
+    <string name="widget_files_label">Starry My Files (1x2)</string>
+    <string name="widget_notes_label">Starry Notes (1x2)</string>
+    <string name="widget_gallery_label">Starry Gallery (2x1)</string>
+    <string name="widget_music_label">Starry Music (2x1)</string>
+    <string name="widget_weather_label">Starry Weather (2x1)</string>
+    <string name="widget_custom_1x2_label">Starry Custom Tile (1x2)</string>
+    <string name="widget_custom_2x1_label">Starry Custom Tile (2x1)</string>
+</resources>

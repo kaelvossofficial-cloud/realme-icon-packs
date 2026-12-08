@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="starry_night_bg">#0E1E38</color>
+    <color name="starry_night_ink">#F2DFB2</color>
+    <color name="starry_light_bg">#F5E9CE</color>
+    <color name="starry_light_ink">#0E1E38</color>
+    <color name="starry_surface_night">#162A4C</color>
+    <color name="starry_surface_light">#EBDCC0</color>
+</resources>

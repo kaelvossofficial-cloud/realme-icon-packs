@@ -1,0 +1,1250 @@
+{
+  "pack_name": "Starry Caveat Complete Realme Icon Pack",
+  "version": "2.1.0",
+  "total_unique_1x1_icons": 167,
+  "total_stretched_tiles_per_mode": 167,
+  "palette": {
+    "night_bg": "#0E1E38",
+    "night_ink": "#F2DFB2",
+    "light_bg": "#F5E9CE",
+    "light_ink": "#0E1E38",
+    "sheet_chroma_green": "#00FF00"
+  },
+  "shared_generic_mappings": {
+    "ic_android_generic": [
+      "ECOLASH",
+      "StandBy Desk",
+      "WaveDrop"
+    ],
+    "ic_flutter_generic": [
+      "Creaseball",
+      "Finale Task Core",
+      "Sticky"
+    ]
+  },
+  "distinct_similar_pairs": {
+    "calendar": [
+      "calendar_google (31)",
+      "calendar_realme (tear-off 8)"
+    ],
+    "contacts": [
+      "contacts_realme (bust)",
+      "contacts_google (address card)"
+    ],
+    "copilot": [
+      "copilot (solid ribbon)",
+      "copilot_legacy (outlined + star)"
+    ],
+    "blockit": [
+      "blockit_lock (padlock ring)",
+      "blockit_square (corner notch)"
+    ],
+    "messages": [
+      "messages_google (single bubble)",
+      "messages_realme (double bubble + 3 dots)"
+    ],
+    "phone": [
+      "phone_realme (tilted handset)",
+      "phone_google (handset in circle)"
+    ],
+    "photos": [
+      "photos_realme (mountain + moon)",
+      "photos_google (4-blade pinwheel)"
+    ],
+    "payoneer": [
+      "payoneer (clean ring)",
+      "payoneer_papa (ring + dual badge)"
+    ],
+    "qwen": [
+      "qwen (swirl)",
+      "qwen_studio (swirl in circle + dot)"
+    ],
+    "whatsapp": [
+      "whatsapp (classic bubble)",
+      "wa_business (bubble + plus badge)"
+    ],
+    "files": [
+      "files_google (classic folder)",
+      "my_files (pocket folder with peeking sheet)"
+    ],
+    "camera": [
+      "camera (minimalist lens)",
+      "open_camera (aperture shutter blades)"
+    ]
+  },
+  "icons_1x1": [
+    "acode",
+    "ai_studio",
+    "amazon_shopping",
+    "app_market",
+    "apps",
+    "arts_and_culture",
+    "assistant",
+    "authenticator",
+    "binance",
+    "bitwarden",
+    "blockit_lock",
+    "blockit_square",
+    "brainpal",
+    "browser",
+    "business_suite",
+    "calculator",
+    "calendar_google",
+    "calendar_realme",
+    "camera",
+    "canva",
+    "chat",
+    "chatgpt",
+    "chrome",
+    "classroom",
+    "claude",
+    "clock",
+    "clone_phone",
+    "compass",
+    "contacts_google",
+    "contacts_realme",
+    "copilot",
+    "copilot_legacy",
+    "cricscorer",
+    "cue",
+    "daraz",
+    "dawnproof",
+    "deepseek",
+    "dictionary",
+    "digital_wellbeing",
+    "docs",
+    "documents",
+    "doodlewake",
+    "drive",
+    "duolingo",
+    "easypaisa",
+    "edge_gallery",
+    "edits",
+    "eshare",
+    "facebook",
+    "faizan_e_hadees",
+    "family_link",
+    "figma",
+    "files_google",
+    "find_hub",
+    "fiverr",
+    "flow",
+    "flow_music",
+    "gallery_flower",
+    "games",
+    "gemini",
+    "genspark",
+    "github",
+    "gmail",
+    "google",
+    "google_earth",
+    "google_one",
+    "google_tv",
+    "green_electro",
+    "grok",
+    "health",
+    "hollyaudio",
+    "home",
+    "ic_android_generic",
+    "ic_fallback_generic",
+    "ic_flutter_generic",
+    "instagram",
+    "jazz_toolkit",
+    "jazzcash",
+    "jotpad",
+    "keep_notes",
+    "kimi",
+    "kipsian",
+    "lens",
+    "link_to_windows",
+    "linkedin",
+    "liquid_glass_app",
+    "lovable",
+    "magnific",
+    "maps",
+    "markaz",
+    "mashreq_pk",
+    "meet",
+    "messages_google",
+    "messages_realme",
+    "meta_ai",
+    "microsoft_designer",
+    "mobile_harness",
+    "music_note",
+    "music_vinyl",
+    "my_files",
+    "nasa",
+    "netflix",
+    "netmirror",
+    "news",
+    "notebook_lm",
+    "notes_realme",
+    "notion",
+    "obsidian",
+    "obsidian_glass",
+    "open_camera",
+    "outlook",
+    "passwords",
+    "payoneer",
+    "payoneer_papa",
+    "pdf_drive",
+    "phone_google",
+    "phone_manager",
+    "phone_realme",
+    "photos_google",
+    "photos_realme",
+    "pinterest",
+    "pixellab",
+    "play_console",
+    "play_store",
+    "premium_music",
+    "premium_youtube",
+    "productive_os",
+    "pydroid_3",
+    "qwen",
+    "qwen_studio",
+    "readera",
+    "recorder",
+    "reddit",
+    "respiro",
+    "rev",
+    "ringside_launcher",
+    "sadapay",
+    "safety",
+    "scrollsnap",
+    "settings",
+    "shazam",
+    "sheets",
+    "simosa",
+    "sira_tul_jinan",
+    "slack",
+    "slides",
+    "stitch",
+    "study_os",
+    "tamasha",
+    "tasks",
+    "theme_store",
+    "threads",
+    "time_balance",
+    "translate",
+    "ubl_digital",
+    "vibe",
+    "vibes",
+    "videos",
+    "wa_business",
+    "wallet",
+    "wan",
+    "weather",
+    "whatsapp",
+    "whop",
+    "wikipedia",
+    "windows_app",
+    "x_twitter"
+  ],
+  "icons_stretched": [
+    {
+      "app": "acode",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/acode_1x2.png",
+      "light": "stretched_mode/light/acode_1x2.png"
+    },
+    {
+      "app": "ai_studio",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/ai_studio_2x1.png",
+      "light": "stretched_mode/light/ai_studio_2x1.png"
+    },
+    {
+      "app": "amazon_shopping",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/amazon_shopping_2x1.png",
+      "light": "stretched_mode/light/amazon_shopping_2x1.png"
+    },
+    {
+      "app": "app_market",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/app_market_2x1.png",
+      "light": "stretched_mode/light/app_market_2x1.png"
+    },
+    {
+      "app": "apps",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/apps_1x2.png",
+      "light": "stretched_mode/light/apps_1x2.png"
+    },
+    {
+      "app": "arts_and_culture",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/arts_and_culture_1x2.png",
+      "light": "stretched_mode/light/arts_and_culture_1x2.png"
+    },
+    {
+      "app": "assistant",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/assistant_2x1.png",
+      "light": "stretched_mode/light/assistant_2x1.png"
+    },
+    {
+      "app": "authenticator",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/authenticator_1x2.png",
+      "light": "stretched_mode/light/authenticator_1x2.png"
+    },
+    {
+      "app": "binance",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/binance_2x1.png",
+      "light": "stretched_mode/light/binance_2x1.png"
+    },
+    {
+      "app": "bitwarden",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/bitwarden_1x2.png",
+      "light": "stretched_mode/light/bitwarden_1x2.png"
+    },
+    {
+      "app": "blockit_lock",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/blockit_lock_1x2.png",
+      "light": "stretched_mode/light/blockit_lock_1x2.png"
+    },
+    {
+      "app": "blockit_square",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/blockit_square_1x2.png",
+      "light": "stretched_mode/light/blockit_square_1x2.png"
+    },
+    {
+      "app": "brainpal",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/brainpal_1x2.png",
+      "light": "stretched_mode/light/brainpal_1x2.png"
+    },
+    {
+      "app": "browser",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/browser_1x2.png",
+      "light": "stretched_mode/light/browser_1x2.png"
+    },
+    {
+      "app": "business_suite",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/business_suite_2x1.png",
+      "light": "stretched_mode/light/business_suite_2x1.png"
+    },
+    {
+      "app": "calculator",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/calculator_1x2.png",
+      "light": "stretched_mode/light/calculator_1x2.png"
+    },
+    {
+      "app": "calendar_google",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/calendar_google_1x2.png",
+      "light": "stretched_mode/light/calendar_google_1x2.png"
+    },
+    {
+      "app": "calendar_realme",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/calendar_realme_1x2.png",
+      "light": "stretched_mode/light/calendar_realme_1x2.png"
+    },
+    {
+      "app": "camera",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/camera_2x1.png",
+      "light": "stretched_mode/light/camera_2x1.png"
+    },
+    {
+      "app": "canva",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/canva_2x1.png",
+      "light": "stretched_mode/light/canva_2x1.png"
+    },
+    {
+      "app": "chat",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/chat_2x1.png",
+      "light": "stretched_mode/light/chat_2x1.png"
+    },
+    {
+      "app": "chatgpt",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/chatgpt_2x1.png",
+      "light": "stretched_mode/light/chatgpt_2x1.png"
+    },
+    {
+      "app": "chrome",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/chrome_1x2.png",
+      "light": "stretched_mode/light/chrome_1x2.png"
+    },
+    {
+      "app": "classroom",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/classroom_1x2.png",
+      "light": "stretched_mode/light/classroom_1x2.png"
+    },
+    {
+      "app": "claude",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/claude_2x1.png",
+      "light": "stretched_mode/light/claude_2x1.png"
+    },
+    {
+      "app": "clock",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/clock_1x2.png",
+      "light": "stretched_mode/light/clock_1x2.png"
+    },
+    {
+      "app": "clone_phone",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/clone_phone_1x2.png",
+      "light": "stretched_mode/light/clone_phone_1x2.png"
+    },
+    {
+      "app": "compass",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/compass_1x2.png",
+      "light": "stretched_mode/light/compass_1x2.png"
+    },
+    {
+      "app": "contacts_google",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/contacts_google_2x1.png",
+      "light": "stretched_mode/light/contacts_google_2x1.png"
+    },
+    {
+      "app": "contacts_realme",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/contacts_realme_2x1.png",
+      "light": "stretched_mode/light/contacts_realme_2x1.png"
+    },
+    {
+      "app": "copilot",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/copilot_2x1.png",
+      "light": "stretched_mode/light/copilot_2x1.png"
+    },
+    {
+      "app": "copilot_legacy",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/copilot_legacy_2x1.png",
+      "light": "stretched_mode/light/copilot_legacy_2x1.png"
+    },
+    {
+      "app": "cricscorer",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/cricscorer_1x2.png",
+      "light": "stretched_mode/light/cricscorer_1x2.png"
+    },
+    {
+      "app": "cue",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/cue_1x2.png",
+      "light": "stretched_mode/light/cue_1x2.png"
+    },
+    {
+      "app": "daraz",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/daraz_2x1.png",
+      "light": "stretched_mode/light/daraz_2x1.png"
+    },
+    {
+      "app": "dawnproof",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/dawnproof_1x2.png",
+      "light": "stretched_mode/light/dawnproof_1x2.png"
+    },
+    {
+      "app": "deepseek",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/deepseek_2x1.png",
+      "light": "stretched_mode/light/deepseek_2x1.png"
+    },
+    {
+      "app": "dictionary",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/dictionary_1x2.png",
+      "light": "stretched_mode/light/dictionary_1x2.png"
+    },
+    {
+      "app": "digital_wellbeing",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/digital_wellbeing_1x2.png",
+      "light": "stretched_mode/light/digital_wellbeing_1x2.png"
+    },
+    {
+      "app": "docs",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/docs_1x2.png",
+      "light": "stretched_mode/light/docs_1x2.png"
+    },
+    {
+      "app": "documents",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/documents_1x2.png",
+      "light": "stretched_mode/light/documents_1x2.png"
+    },
+    {
+      "app": "doodlewake",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/doodlewake_1x2.png",
+      "light": "stretched_mode/light/doodlewake_1x2.png"
+    },
+    {
+      "app": "drive",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/drive_1x2.png",
+      "light": "stretched_mode/light/drive_1x2.png"
+    },
+    {
+      "app": "duolingo",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/duolingo_1x2.png",
+      "light": "stretched_mode/light/duolingo_1x2.png"
+    },
+    {
+      "app": "easypaisa",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/easypaisa_2x1.png",
+      "light": "stretched_mode/light/easypaisa_2x1.png"
+    },
+    {
+      "app": "edge_gallery",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/edge_gallery_2x1.png",
+      "light": "stretched_mode/light/edge_gallery_2x1.png"
+    },
+    {
+      "app": "edits",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/edits_2x1.png",
+      "light": "stretched_mode/light/edits_2x1.png"
+    },
+    {
+      "app": "eshare",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/eshare_1x2.png",
+      "light": "stretched_mode/light/eshare_1x2.png"
+    },
+    {
+      "app": "facebook",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/facebook_2x1.png",
+      "light": "stretched_mode/light/facebook_2x1.png"
+    },
+    {
+      "app": "faizan_e_hadees",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/faizan_e_hadees_1x2.png",
+      "light": "stretched_mode/light/faizan_e_hadees_1x2.png"
+    },
+    {
+      "app": "family_link",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/family_link_1x2.png",
+      "light": "stretched_mode/light/family_link_1x2.png"
+    },
+    {
+      "app": "figma",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/figma_2x1.png",
+      "light": "stretched_mode/light/figma_2x1.png"
+    },
+    {
+      "app": "files_google",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/files_google_1x2.png",
+      "light": "stretched_mode/light/files_google_1x2.png"
+    },
+    {
+      "app": "find_hub",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/find_hub_1x2.png",
+      "light": "stretched_mode/light/find_hub_1x2.png"
+    },
+    {
+      "app": "fiverr",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/fiverr_2x1.png",
+      "light": "stretched_mode/light/fiverr_2x1.png"
+    },
+    {
+      "app": "flow",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/flow_2x1.png",
+      "light": "stretched_mode/light/flow_2x1.png"
+    },
+    {
+      "app": "flow_music",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/flow_music_2x1.png",
+      "light": "stretched_mode/light/flow_music_2x1.png"
+    },
+    {
+      "app": "gallery_flower",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/gallery_flower_2x1.png",
+      "light": "stretched_mode/light/gallery_flower_2x1.png"
+    },
+    {
+      "app": "games",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/games_2x1.png",
+      "light": "stretched_mode/light/games_2x1.png"
+    },
+    {
+      "app": "gemini",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/gemini_2x1.png",
+      "light": "stretched_mode/light/gemini_2x1.png"
+    },
+    {
+      "app": "genspark",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/genspark_2x1.png",
+      "light": "stretched_mode/light/genspark_2x1.png"
+    },
+    {
+      "app": "github",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/github_1x2.png",
+      "light": "stretched_mode/light/github_1x2.png"
+    },
+    {
+      "app": "gmail",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/gmail_2x1.png",
+      "light": "stretched_mode/light/gmail_2x1.png"
+    },
+    {
+      "app": "google",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/google_1x2.png",
+      "light": "stretched_mode/light/google_1x2.png"
+    },
+    {
+      "app": "google_earth",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/google_earth_1x2.png",
+      "light": "stretched_mode/light/google_earth_1x2.png"
+    },
+    {
+      "app": "google_one",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/google_one_1x2.png",
+      "light": "stretched_mode/light/google_one_1x2.png"
+    },
+    {
+      "app": "google_tv",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/google_tv_2x1.png",
+      "light": "stretched_mode/light/google_tv_2x1.png"
+    },
+    {
+      "app": "green_electro",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/green_electro_1x2.png",
+      "light": "stretched_mode/light/green_electro_1x2.png"
+    },
+    {
+      "app": "grok",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/grok_2x1.png",
+      "light": "stretched_mode/light/grok_2x1.png"
+    },
+    {
+      "app": "health",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/health_1x2.png",
+      "light": "stretched_mode/light/health_1x2.png"
+    },
+    {
+      "app": "hollyaudio",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/hollyaudio_2x1.png",
+      "light": "stretched_mode/light/hollyaudio_2x1.png"
+    },
+    {
+      "app": "home",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/home_1x2.png",
+      "light": "stretched_mode/light/home_1x2.png"
+    },
+    {
+      "app": "ic_android_generic",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/ic_android_generic_1x2.png",
+      "light": "stretched_mode/light/ic_android_generic_1x2.png"
+    },
+    {
+      "app": "ic_fallback_generic",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/ic_fallback_generic_1x2.png",
+      "light": "stretched_mode/light/ic_fallback_generic_1x2.png"
+    },
+    {
+      "app": "ic_flutter_generic",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/ic_flutter_generic_1x2.png",
+      "light": "stretched_mode/light/ic_flutter_generic_1x2.png"
+    },
+    {
+      "app": "instagram",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/instagram_2x1.png",
+      "light": "stretched_mode/light/instagram_2x1.png"
+    },
+    {
+      "app": "jazz_toolkit",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/jazz_toolkit_1x2.png",
+      "light": "stretched_mode/light/jazz_toolkit_1x2.png"
+    },
+    {
+      "app": "jazzcash",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/jazzcash_2x1.png",
+      "light": "stretched_mode/light/jazzcash_2x1.png"
+    },
+    {
+      "app": "jotpad",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/jotpad_1x2.png",
+      "light": "stretched_mode/light/jotpad_1x2.png"
+    },
+    {
+      "app": "keep_notes",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/keep_notes_1x2.png",
+      "light": "stretched_mode/light/keep_notes_1x2.png"
+    },
+    {
+      "app": "kimi",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/kimi_2x1.png",
+      "light": "stretched_mode/light/kimi_2x1.png"
+    },
+    {
+      "app": "kipsian",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/kipsian_1x2.png",
+      "light": "stretched_mode/light/kipsian_1x2.png"
+    },
+    {
+      "app": "lens",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/lens_1x2.png",
+      "light": "stretched_mode/light/lens_1x2.png"
+    },
+    {
+      "app": "link_to_windows",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/link_to_windows_1x2.png",
+      "light": "stretched_mode/light/link_to_windows_1x2.png"
+    },
+    {
+      "app": "linkedin",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/linkedin_2x1.png",
+      "light": "stretched_mode/light/linkedin_2x1.png"
+    },
+    {
+      "app": "liquid_glass_app",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/liquid_glass_app_1x2.png",
+      "light": "stretched_mode/light/liquid_glass_app_1x2.png"
+    },
+    {
+      "app": "lovable",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/lovable_2x1.png",
+      "light": "stretched_mode/light/lovable_2x1.png"
+    },
+    {
+      "app": "magnific",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/magnific_2x1.png",
+      "light": "stretched_mode/light/magnific_2x1.png"
+    },
+    {
+      "app": "maps",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/maps_1x2.png",
+      "light": "stretched_mode/light/maps_1x2.png"
+    },
+    {
+      "app": "markaz",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/markaz_2x1.png",
+      "light": "stretched_mode/light/markaz_2x1.png"
+    },
+    {
+      "app": "mashreq_pk",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/mashreq_pk_2x1.png",
+      "light": "stretched_mode/light/mashreq_pk_2x1.png"
+    },
+    {
+      "app": "meet",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/meet_2x1.png",
+      "light": "stretched_mode/light/meet_2x1.png"
+    },
+    {
+      "app": "messages_google",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/messages_google_2x1.png",
+      "light": "stretched_mode/light/messages_google_2x1.png"
+    },
+    {
+      "app": "messages_realme",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/messages_realme_2x1.png",
+      "light": "stretched_mode/light/messages_realme_2x1.png"
+    },
+    {
+      "app": "meta_ai",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/meta_ai_2x1.png",
+      "light": "stretched_mode/light/meta_ai_2x1.png"
+    },
+    {
+      "app": "microsoft_designer",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/microsoft_designer_2x1.png",
+      "light": "stretched_mode/light/microsoft_designer_2x1.png"
+    },
+    {
+      "app": "mobile_harness",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/mobile_harness_1x2.png",
+      "light": "stretched_mode/light/mobile_harness_1x2.png"
+    },
+    {
+      "app": "music_note",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/music_note_2x1.png",
+      "light": "stretched_mode/light/music_note_2x1.png"
+    },
+    {
+      "app": "music_vinyl",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/music_vinyl_2x1.png",
+      "light": "stretched_mode/light/music_vinyl_2x1.png"
+    },
+    {
+      "app": "my_files",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/my_files_1x2.png",
+      "light": "stretched_mode/light/my_files_1x2.png"
+    },
+    {
+      "app": "nasa",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/nasa_1x2.png",
+      "light": "stretched_mode/light/nasa_1x2.png"
+    },
+    {
+      "app": "netflix",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/netflix_2x1.png",
+      "light": "stretched_mode/light/netflix_2x1.png"
+    },
+    {
+      "app": "netmirror",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/netmirror_2x1.png",
+      "light": "stretched_mode/light/netmirror_2x1.png"
+    },
+    {
+      "app": "news",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/news_1x2.png",
+      "light": "stretched_mode/light/news_1x2.png"
+    },
+    {
+      "app": "notebook_lm",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/notebook_lm_2x1.png",
+      "light": "stretched_mode/light/notebook_lm_2x1.png"
+    },
+    {
+      "app": "notes_realme",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/notes_realme_1x2.png",
+      "light": "stretched_mode/light/notes_realme_1x2.png"
+    },
+    {
+      "app": "notion",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/notion_1x2.png",
+      "light": "stretched_mode/light/notion_1x2.png"
+    },
+    {
+      "app": "obsidian",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/obsidian_1x2.png",
+      "light": "stretched_mode/light/obsidian_1x2.png"
+    },
+    {
+      "app": "obsidian_glass",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/obsidian_glass_1x2.png",
+      "light": "stretched_mode/light/obsidian_glass_1x2.png"
+    },
+    {
+      "app": "open_camera",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/open_camera_2x1.png",
+      "light": "stretched_mode/light/open_camera_2x1.png"
+    },
+    {
+      "app": "outlook",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/outlook_2x1.png",
+      "light": "stretched_mode/light/outlook_2x1.png"
+    },
+    {
+      "app": "passwords",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/passwords_1x2.png",
+      "light": "stretched_mode/light/passwords_1x2.png"
+    },
+    {
+      "app": "payoneer",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/payoneer_2x1.png",
+      "light": "stretched_mode/light/payoneer_2x1.png"
+    },
+    {
+      "app": "payoneer_papa",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/payoneer_papa_2x1.png",
+      "light": "stretched_mode/light/payoneer_papa_2x1.png"
+    },
+    {
+      "app": "pdf_drive",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/pdf_drive_1x2.png",
+      "light": "stretched_mode/light/pdf_drive_1x2.png"
+    },
+    {
+      "app": "phone_google",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/phone_google_2x1.png",
+      "light": "stretched_mode/light/phone_google_2x1.png"
+    },
+    {
+      "app": "phone_manager",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/phone_manager_1x2.png",
+      "light": "stretched_mode/light/phone_manager_1x2.png"
+    },
+    {
+      "app": "phone_realme",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/phone_realme_2x1.png",
+      "light": "stretched_mode/light/phone_realme_2x1.png"
+    },
+    {
+      "app": "photos_google",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/photos_google_2x1.png",
+      "light": "stretched_mode/light/photos_google_2x1.png"
+    },
+    {
+      "app": "photos_realme",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/photos_realme_2x1.png",
+      "light": "stretched_mode/light/photos_realme_2x1.png"
+    },
+    {
+      "app": "pinterest",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/pinterest_2x1.png",
+      "light": "stretched_mode/light/pinterest_2x1.png"
+    },
+    {
+      "app": "pixellab",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/pixellab_2x1.png",
+      "light": "stretched_mode/light/pixellab_2x1.png"
+    },
+    {
+      "app": "play_console",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/play_console_1x2.png",
+      "light": "stretched_mode/light/play_console_1x2.png"
+    },
+    {
+      "app": "play_store",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/play_store_2x1.png",
+      "light": "stretched_mode/light/play_store_2x1.png"
+    },
+    {
+      "app": "premium_music",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/premium_music_2x1.png",
+      "light": "stretched_mode/light/premium_music_2x1.png"
+    },
+    {
+      "app": "premium_youtube",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/premium_youtube_2x1.png",
+      "light": "stretched_mode/light/premium_youtube_2x1.png"
+    },
+    {
+      "app": "productive_os",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/productive_os_1x2.png",
+      "light": "stretched_mode/light/productive_os_1x2.png"
+    },
+    {
+      "app": "pydroid_3",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/pydroid_3_1x2.png",
+      "light": "stretched_mode/light/pydroid_3_1x2.png"
+    },
+    {
+      "app": "qwen",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/qwen_2x1.png",
+      "light": "stretched_mode/light/qwen_2x1.png"
+    },
+    {
+      "app": "qwen_studio",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/qwen_studio_2x1.png",
+      "light": "stretched_mode/light/qwen_studio_2x1.png"
+    },
+    {
+      "app": "readera",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/readera_1x2.png",
+      "light": "stretched_mode/light/readera_1x2.png"
+    },
+    {
+      "app": "recorder",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/recorder_2x1.png",
+      "light": "stretched_mode/light/recorder_2x1.png"
+    },
+    {
+      "app": "reddit",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/reddit_2x1.png",
+      "light": "stretched_mode/light/reddit_2x1.png"
+    },
+    {
+      "app": "respiro",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/respiro_1x2.png",
+      "light": "stretched_mode/light/respiro_1x2.png"
+    },
+    {
+      "app": "rev",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/rev_1x2.png",
+      "light": "stretched_mode/light/rev_1x2.png"
+    },
+    {
+      "app": "ringside_launcher",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/ringside_launcher_1x2.png",
+      "light": "stretched_mode/light/ringside_launcher_1x2.png"
+    },
+    {
+      "app": "sadapay",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/sadapay_2x1.png",
+      "light": "stretched_mode/light/sadapay_2x1.png"
+    },
+    {
+      "app": "safety",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/safety_1x2.png",
+      "light": "stretched_mode/light/safety_1x2.png"
+    },
+    {
+      "app": "scrollsnap",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/scrollsnap_1x2.png",
+      "light": "stretched_mode/light/scrollsnap_1x2.png"
+    },
+    {
+      "app": "settings",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/settings_1x2.png",
+      "light": "stretched_mode/light/settings_1x2.png"
+    },
+    {
+      "app": "shazam",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/shazam_2x1.png",
+      "light": "stretched_mode/light/shazam_2x1.png"
+    },
+    {
+      "app": "sheets",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/sheets_1x2.png",
+      "light": "stretched_mode/light/sheets_1x2.png"
+    },
+    {
+      "app": "simosa",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/simosa_1x2.png",
+      "light": "stretched_mode/light/simosa_1x2.png"
+    },
+    {
+      "app": "sira_tul_jinan",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/sira_tul_jinan_1x2.png",
+      "light": "stretched_mode/light/sira_tul_jinan_1x2.png"
+    },
+    {
+      "app": "slack",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/slack_2x1.png",
+      "light": "stretched_mode/light/slack_2x1.png"
+    },
+    {
+      "app": "slides",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/slides_1x2.png",
+      "light": "stretched_mode/light/slides_1x2.png"
+    },
+    {
+      "app": "stitch",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/stitch_2x1.png",
+      "light": "stretched_mode/light/stitch_2x1.png"
+    },
+    {
+      "app": "study_os",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/study_os_1x2.png",
+      "light": "stretched_mode/light/study_os_1x2.png"
+    },
+    {
+      "app": "tamasha",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/tamasha_2x1.png",
+      "light": "stretched_mode/light/tamasha_2x1.png"
+    },
+    {
+      "app": "tasks",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/tasks_1x2.png",
+      "light": "stretched_mode/light/tasks_1x2.png"
+    },
+    {
+      "app": "theme_store",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/theme_store_1x2.png",
+      "light": "stretched_mode/light/theme_store_1x2.png"
+    },
+    {
+      "app": "threads",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/threads_2x1.png",
+      "light": "stretched_mode/light/threads_2x1.png"
+    },
+    {
+      "app": "time_balance",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/time_balance_1x2.png",
+      "light": "stretched_mode/light/time_balance_1x2.png"
+    },
+    {
+      "app": "translate",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/translate_1x2.png",
+      "light": "stretched_mode/light/translate_1x2.png"
+    },
+    {
+      "app": "ubl_digital",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/ubl_digital_2x1.png",
+      "light": "stretched_mode/light/ubl_digital_2x1.png"
+    },
+    {
+      "app": "vibe",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/vibe_2x1.png",
+      "light": "stretched_mode/light/vibe_2x1.png"
+    },
+    {
+      "app": "vibes",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/vibes_2x1.png",
+      "light": "stretched_mode/light/vibes_2x1.png"
+    },
+    {
+      "app": "videos",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/videos_2x1.png",
+      "light": "stretched_mode/light/videos_2x1.png"
+    },
+    {
+      "app": "wa_business",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/wa_business_2x1.png",
+      "light": "stretched_mode/light/wa_business_2x1.png"
+    },
+    {
+      "app": "wallet",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/wallet_2x1.png",
+      "light": "stretched_mode/light/wallet_2x1.png"
+    },
+    {
+      "app": "wan",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/wan_2x1.png",
+      "light": "stretched_mode/light/wan_2x1.png"
+    },
+    {
+      "app": "weather",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/weather_2x1.png",
+      "light": "stretched_mode/light/weather_2x1.png"
+    },
+    {
+      "app": "whatsapp",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/whatsapp_2x1.png",
+      "light": "stretched_mode/light/whatsapp_2x1.png"
+    },
+    {
+      "app": "whop",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/whop_2x1.png",
+      "light": "stretched_mode/light/whop_2x1.png"
+    },
+    {
+      "app": "wikipedia",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/wikipedia_1x2.png",
+      "light": "stretched_mode/light/wikipedia_1x2.png"
+    },
+    {
+      "app": "windows_app",
+      "orientation": "1x2",
+      "night": "stretched_mode/night/windows_app_1x2.png",
+      "light": "stretched_mode/light/windows_app_1x2.png"
+    },
+    {
+      "app": "x_twitter",
+      "orientation": "2x1",
+      "night": "stretched_mode/night/x_twitter_2x1.png",
+      "light": "stretched_mode/light/x_twitter_2x1.png"
+    }
+  ],
+  "stretched_2x1_count": 85,
+  "stretched_1x2_count": 82
+}

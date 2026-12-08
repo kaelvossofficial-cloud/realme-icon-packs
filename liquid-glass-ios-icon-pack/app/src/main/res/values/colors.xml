@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_obsidian_bg">#0B1220</color>
+    <color name="glass_obsidian_surface">#162238</color>
+    <color name="glass_frost_ink">#E9F0FF</color>
+    <color name="glass_mist_bg">#EEF3FA</color>
+    <color name="glass_crystal_surface">#FFFFFF</color>
+    <color name="glass_slate_ink">#0F1A2E</color>
+</resources>

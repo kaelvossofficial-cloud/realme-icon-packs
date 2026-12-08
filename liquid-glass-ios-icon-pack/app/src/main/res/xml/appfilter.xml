@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <iconback img1="iconback" />
+    <iconmask img1="iconmask" />
+    <iconupon img1="iconupon" />
+    <scale factor="0.72" />
+
+    <!-- Acode -->
+    <item component="ComponentInfo{com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivity}" drawable="ic_acode" />
+    <item component="ComponentInfo{com.foxdebug.acode/com.foxdebug.acode.MainActivity}" drawable="ic_acode" />
+    <!-- Google AI Studio -->
+    <item component="ComponentInfo{com.google.android.apps.aistudio/com.google.android.apps.aistudio.MainActivity}" drawable="ic_ai_studio" />
+    <!-- Amazon Shopping -->
+    <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon_shopping" />
+    <!-- App Market -->
+    <item component="ComponentInfo{com.heytap.market/com.heytap.market.MainActivity}" drawable="ic_app_market" />
+    <item component="ComponentInfo{com.oppo.market/com.oppo.market.MainActivity}" drawable="ic_app_market" />
+    <!-- App Drawer / Apps -->
+    <item component="ComponentInfo{com.tahirlabs.apps/com.tahirlabs.apps.MainActivity}" drawable="ic_apps" />
+    <!-- Google Arts & Culture -->
+    <item component="ComponentInfo{com.google.android.apps.cultural/com.google.android.apps.cultural.activities.MainActivity}" drawable="ic_arts_and_culture" />
+    <!-- Google Assistant -->
+    <item component="ComponentInfo{com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity}" drawable="ic_assistant" />
+    <!-- Google Authenticator -->
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator.AuthenticatorActivity}" drawable="ic_authenticator" />
+    <!-- Binance -->
+    <item component="ComponentInfo{com.binance.dev/com.binance.dev.SplashActivity}" drawable="ic_binance" />
+    <!-- Bitwarden -->
+    <item component="ComponentInfo{com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity}" drawable="ic_bitwarden" />
+    <!-- Blockit (Lock Variant) -->
+    <item component="ComponentInfo{com.hypenet.focused/com.hypenet.focused.MainActivity}" drawable="ic_blockit_lock" />
+    <!-- Blockit (Square Variant) -->
+    <item component="ComponentInfo{com.hypenet.focused.pro/com.hypenet.focused.pro.MainActivity}" drawable="ic_blockit_square" />
+    <item component="ComponentInfo{com.blockit.timer/com.blockit.timer.MainActivity}" drawable="ic_blockit_square" />
+    <!-- BrainPal -->
+    <item component="ComponentInfo{com.brainpal.app/com.brainpal.app.MainActivity}" drawable="ic_brainpal" />
+    <!-- Realme Internet Browser -->
+    <item component="ComponentInfo{com.heytap.browser/com.heytap.browser.MainActivity}" drawable="ic_browser" />
+    <item component="ComponentInfo{com.coloros.browser/com.coloros.browser.MainActivity}" drawable="ic_browser" />
+    <item component="ComponentInfo{com.oppo.browser/com.oppo.browser.MainActivity}" drawable="ic_browser" />
+    <!-- Meta Business Suite -->
+    <item component="ComponentInfo{com.facebook.pages.app/com.facebook.pages.app.activity.PagesManagerChromeActivity}" drawable="ic_business_suite" />
+    <!-- Calculator -->
+    <item component="ComponentInfo{com.coloros.calculator/com.android.calculator2.Calculator}" drawable="ic_calculator" />
+    <item component="ComponentInfo{com.oneplus.calculator/com.oneplus.calculator.Calculator}" drawable="ic_calculator" />
+    <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}" drawable="ic_calculator" />
+    <item component="ComponentInfo{com.android.calculator2/com.android.calculator2.Calculator}" drawable="ic_calculator" />
+    <!-- Google Calendar -->
+    <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="ic_calendar_google" />
+    <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}" drawable="ic_calendar_google" />
+    <!-- Realme Calendar -->
+    <item component="ComponentInfo{com.coloros.calendar/com.android.calendar.AllInOneActivity}" drawable="ic_calendar_realme" />
+    <item component="ComponentInfo{com.oplus.calendar/com.android.calendar.AllInOneActivity}" drawable="ic_calendar_realme" />
+    <item component="ComponentInfo{com.android.calendar/com.android.calendar.AllInOneActivity}" drawable="ic_calendar_realme" />
+    <item component="ComponentInfo{com.oneplus.calendar/com.android.calendar.AllInOneActivity}" drawable="ic_calendar_realme" />
+    <!-- Realme Camera -->
+    <item component="ComponentInfo{com.oplus.camera/com.oplus.camera.Camera}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.oppo.camera/com.oppo.camera.Camera}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.oneplus.camera/com.oneplus.camera.OPCameraActivity}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.android.camera/com.android.camera.Camera}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.android.camera2/com.android.camera.CameraLauncher}" drawable="ic_camera" />
+    <!-- Canva -->
+    <item component="ComponentInfo{com.canva.editor/com.canva.app.editor.MainActivity}" drawable="ic_canva" />
+    <!-- Google Chat -->
+    <item component="ComponentInfo{com.google.android.apps.dynamite/com.google.android.apps.dynamite.startup.StartUpActivity}" drawable="ic_chat" />
+    <!-- ChatGPT -->
+    <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="ic_chatgpt" />
+    <!-- Google Chrome -->
+    <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="ic_chrome" />
+    <!-- Google Classroom -->
+    <item component="ComponentInfo{com.google.android.apps.classroom/com.google.android.apps.classroom.SplashActivity}" drawable="ic_classroom" />
+    <!-- Claude -->
+    <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.main.MainActivity}" drawable="ic_claude" />
+    <!-- Clock -->
+    <item component="ComponentInfo{com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.oneplus.deskclock/com.oneplus.deskclock.DeskClock}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
+    <!-- Clone Phone -->
+    <item component="ComponentInfo{com.coloros.backuprestore/com.coloros.backuprestore.activity.BootActivity}" drawable="ic_clone_phone" />
+    <item component="ComponentInfo{com.oneplus.backuprestore/com.oneplus.backuprestore.activity.BootActivity}" drawable="ic_clone_phone" />
+    <!-- Compass -->
+    <item component="ComponentInfo{com.coloros.compass2/com.coloros.compass2.CompassActivity}" drawable="ic_compass" />
+    <item component="ComponentInfo{com.coloros.compass/com.coloros.compass.CompassActivity}" drawable="ic_compass" />
+    <!-- Google Contacts -->
+    <item component="ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_google" />
+    <!-- Realme Contacts -->
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_realme" />
+    <item component="ComponentInfo{com.coloros.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_realme" />
+    <item component="ComponentInfo{com.oplus.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_realme" />
+    <!-- Microsoft Copilot -->
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.MainActivity}" drawable="ic_copilot" />
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.sapphire.app.MainActivity}" drawable="ic_copilot" />
+    <!-- Copilot Legacy (Bing) -->
+    <item component="ComponentInfo{com.microsoft.bing/com.microsoft.sapphire.app.MainActivity}" drawable="ic_copilot_legacy" />
+    <item component="ComponentInfo{com.microsoft.bing/com.microsoft.clients.bing.app.MainActivity}" drawable="ic_copilot_legacy" />
+    <!-- CricScorer -->
+    <item component="ComponentInfo{com.g12.cric.scorer/com.g12.cric.scorer.MainActivity}" drawable="ic_cricscorer" />
+    <item component="ComponentInfo{com.stridedge.stridedge_scoring/com.stridedge.stridedge_scoring.MainActivity}" drawable="ic_cricscorer" />
+    <item component="ComponentInfo{io.cricketscorerk.cricscorerkmatch/io.cricketscorerk.cricscorerkmatch.MainActivity}" drawable="ic_cricscorer" />
+    <!-- Cue -->
+    <item component="ComponentInfo{com.cue.app/com.cue.app.MainActivity}" drawable="ic_cue" />
+    <!-- Daraz -->
+    <item component="ComponentInfo{com.daraz.android/com.daraz.android.MainActivity}" drawable="ic_daraz" />
+    <!-- DawnProof -->
+    <item component="ComponentInfo{com.dawnproof.app/com.dawnproof.app.MainActivity}" drawable="ic_dawnproof" />
+    <!-- DeepSeek -->
+    <item component="ComponentInfo{com.deepseek.chat/com.deepseek.chat.MainActivity}" drawable="ic_deepseek" />
+    <!-- Dictionary -->
+    <item component="ComponentInfo{com.merriamwebster/com.merriamwebster.MainActivity}" drawable="ic_dictionary" />
+    <item component="ComponentInfo{com.dictionary/com.dictionary.SplashActivity}" drawable="ic_dictionary" />
+    <!-- Digital Wellbeing -->
+    <item component="ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.settings.TopLevelSettingsActivity}" drawable="ic_digital_wellbeing" />
+    <item component="ComponentInfo{com.oplus.digitalwellbeing/com.oplus.digitalwellbeing.MainActivity}" drawable="ic_digital_wellbeing" />
+    <!-- Google Docs -->
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_docs" />
+    <!-- Documents -->
+    <item component="ComponentInfo{cn.wps.moffice_eng/cn.wps.moffice.documentmanager.PreStartActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.tahirlabs.documents/com.tahirlabs.documents.MainActivity}" drawable="ic_documents" />
+    <!-- Doodlewake -->
+    <item component="ComponentInfo{com.locgoods.riseup/com.locgoods.riseup.MainActivity}" drawable="ic_doodlewake" />
+    <!-- Google Drive -->
+    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_drive" />
+    <!-- Duolingo -->
+    <item component="ComponentInfo{com.duolingo/com.duolingo.app.LoginActivity}" drawable="ic_duolingo" />
+    <!-- easypaisa -->
+    <item component="ComponentInfo{pk.com.telenor.phoenix/pk.com.telenor.phoenix.SplashActivity}" drawable="ic_easypaisa" />
+    <!-- Google AI Edge Gallery -->
+    <item component="ComponentInfo{com.google.ai.edge.gallery/com.google.ai.edge.gallery.MainActivity}" drawable="ic_edge_gallery" />
+    <!-- Edits (Instagram) -->
+    <item component="ComponentInfo{com.instagram.basel/com.instagram.basel.main.MainActivity}" drawable="ic_edits" />
+    <!-- EShare -->
+    <item component="ComponentInfo{com.eshare.clientv2/com.eshare.clientv2.MainActivity}" drawable="ic_eshare" />
+    <!-- Facebook -->
+    <item component="ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity}" drawable="ic_facebook" />
+    <item component="ComponentInfo{com.facebook.lite/com.facebook.lite.MainActivity}" drawable="ic_facebook" />
+    <!-- Faizan e Hadees -->
+    <item component="ComponentInfo{com.dawateislami.islam.sunnah.hadees/com.dawateislami.islam.sunnah.hadees.MainActivity}" drawable="ic_faizan_e_hadees" />
+    <!-- Google Family Link -->
+    <item component="ComponentInfo{com.google.android.apps.kids.familylink/com.google.android.apps.kids.familylink.home.HomeActivity}" drawable="ic_family_link" />
+    <!-- Figma -->
+    <item component="ComponentInfo{com.figma.mirror/com.figma.mirror.MainActivity}" drawable="ic_figma" />
+    <!-- Files by Google -->
+    <item component="ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}" drawable="ic_files_google" />
+    <!-- Google Find Hub -->
+    <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity}" drawable="ic_find_hub" />
+    <!-- Fiverr -->
+    <item component="ComponentInfo{com.fiverr.fiverr/com.fiverr.fiverr.MainActivity}" drawable="ic_fiverr" />
+    <!-- Google Flow -->
+    <item component="ComponentInfo{com.google.android.apps.labs.whisk/com.google.android.apps.labs.whisk.MainActivity}" drawable="ic_flow" />
+    <!-- Flow Music -->
+    <item component="ComponentInfo{com.flowmusic.app/com.flowmusic.app.MainActivity}" drawable="ic_flow_music" />
+    <!-- Gallery (Classic) -->
+    <item component="ComponentInfo{com.android.gallery3d/com.android.gallery3d.app.GalleryActivity}" drawable="ic_gallery_flower" />
+    <item component="ComponentInfo{com.realme.gallery/com.realme.gallery.MainActivity}" drawable="ic_gallery_flower" />
+    <!-- Games -->
+    <item component="ComponentInfo{com.oplus.games/com.oplus.games.MainActivity}" drawable="ic_games" />
+    <item component="ComponentInfo{com.coloros.gamespace/com.coloros.gamespace.MainActivity}" drawable="ic_games" />
+    <item component="ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity}" drawable="ic_games" />
+    <!-- Google Gemini -->
+    <item component="ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity}" drawable="ic_gemini" />
+    <!-- Genspark -->
+    <item component="ComponentInfo{ai.genspark.app/ai.genspark.app.MainActivity}" drawable="ic_genspark" />
+    <!-- GitHub -->
+    <item component="ComponentInfo{com.github.android/com.github.android.activities.MainActivity}" drawable="ic_github" />
+    <!-- Gmail -->
+    <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}" drawable="ic_gmail" />
+    <!-- Google -->
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}" drawable="ic_google" />
+    <!-- Google Earth -->
+    <item component="ComponentInfo{com.google.earth/com.google.earth.EarthActivity}" drawable="ic_google_earth" />
+    <!-- Google One -->
+    <item component="ComponentInfo{com.google.android.apps.subscriptions.red/com.google.android.apps.subscriptions.red.LauncherActivity}" drawable="ic_google_one" />
+    <!-- Google TV -->
+    <item component="ComponentInfo{com.google.android.videos/com.google.android.youtube.videos.EntryPoint}" drawable="ic_google_tv" />
+    <!-- Green Electro -->
+    <item component="ComponentInfo{com.shahzaib.rykelectro/com.shahzaib.rykelectro.MainActivity}" drawable="ic_green_electro" />
+    <item component="ComponentInfo{com.orizonsol.greenelectro/com.orizonsol.greenelectro.MainActivity}" drawable="ic_green_electro" />
+    <!-- Grok -->
+    <item component="ComponentInfo{ai.x.grok/ai.x.grok.MainActivity}" drawable="ic_grok" />
+    <!-- Health Connect / Google Fit -->
+    <item component="ComponentInfo{com.google.android.apps.fitness/com.google.android.apps.fitness.welcome.WelcomeActivity}" drawable="ic_health" />
+    <item component="ComponentInfo{com.google.android.apps.healthdata/com.google.android.apps.healthdata.MainActivity}" drawable="ic_health" />
+    <!-- HollyAudio -->
+    <item component="ComponentInfo{com.hollyland.larkc1/com.hollyland.larkc1.MainActivity}" drawable="ic_hollyaudio" />
+    <!-- Google Home -->
+    <item component="ComponentInfo{com.google.android.apps.chromecast.app/com.google.android.apps.chromecast.app.DiscoveryActivity}" drawable="ic_home" />
+    <!-- Android Generic (ECOLASH / StandBy Desk / WaveDrop) -->
+    <item component="ComponentInfo{com.ecolash.app/com.ecolash.app.MainActivity}" drawable="ic_android_generic" />
+    <item component="ComponentInfo{com.standbydesk.app/com.standbydesk.app.MainActivity}" drawable="ic_android_generic" />
+    <item component="ComponentInfo{com.wavedrop.app/com.wavedrop.app.MainActivity}" drawable="ic_android_generic" />
+    <!-- Starry Caveat Fallback Tile -->
+    <item component="ComponentInfo{com.tahirlabs.starrycaveat.fallback/com.tahirlabs.starrycaveat.fallback.MainActivity}" drawable="ic_fallback_generic" />
+    <!-- Flutter Generic (Creaseball / Finale Task Core / Sticky) -->
+    <item component="ComponentInfo{com.creaseball.app/com.creaseball.app.MainActivity}" drawable="ic_flutter_generic" />
+    <item component="ComponentInfo{com.finaletaskcore.app/com.finaletaskcore.app.MainActivity}" drawable="ic_flutter_generic" />
+    <item component="ComponentInfo{com.sticky.notes.flutter/com.sticky.notes.flutter.MainActivity}" drawable="ic_flutter_generic" />
+    <!-- Instagram -->
+    <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity}" drawable="ic_instagram" />
+    <!-- Jazz SIM Toolkit -->
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain}" drawable="ic_jazz_toolkit" />
+    <!-- JazzCash -->
+    <item component="ComponentInfo{com.techlogix.mobilinkcustomer/com.techlogix.mobilinkcustomer.MainActivity}" drawable="ic_jazzcash" />
+    <!-- JotPad -->
+    <item component="ComponentInfo{com.jotpad.app/com.jotpad.app.MainActivity}" drawable="ic_jotpad" />
+    <!-- Google Keep -->
+    <item component="ComponentInfo{com.google.android.keep/com.google.android.keep.activities.BrowseActivity}" drawable="ic_keep_notes" />
+    <!-- Kimi -->
+    <item component="ComponentInfo{com.moonshot.kimichat/com.moonshot.kimichat.MainActivity}" drawable="ic_kimi" />
+    <!-- Kipsian -->
+    <item component="ComponentInfo{com.kipsian.app/com.kipsian.app.MainActivity}" drawable="ic_kipsian" />
+    <!-- Google Lens -->
+    <item component="ComponentInfo{com.google.ar.lens/com.google.vr.apps.ornament.app.lens.LensLauncherActivity}" drawable="ic_lens" />
+    <!-- Link to Windows -->
+    <item component="ComponentInfo{com.microsoft.appmanager/com.microsoft.appmanager.StartActivity}" drawable="ic_link_to_windows" />
+    <!-- LinkedIn -->
+    <item component="ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity}" drawable="ic_linkedin" />
+    <!-- Liquid Glass -->
+    <item component="ComponentInfo{com.liquidglass.app/com.liquidglass.app.MainActivity}" drawable="ic_liquid_glass_app" />
+    <!-- Lovable -->
+    <item component="ComponentInfo{dev.lovable.app/dev.lovable.app.MainActivity}" drawable="ic_lovable" />
+    <!-- Magnific AI -->
+    <item component="ComponentInfo{ai.magnific.app/ai.magnific.app.MainActivity}" drawable="ic_magnific" />
+    <!-- Google Maps -->
+    <item component="ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}" drawable="ic_maps" />
+    <!-- Markaz -->
+    <item component="ComponentInfo{com.markaz.app/com.markaz.app.MainActivity}" drawable="ic_markaz" />
+    <!-- Mashreq Pakistan -->
+    <item component="ComponentInfo{com.mashreq.pakistan/com.mashreq.pakistan.MainActivity}" drawable="ic_mashreq_pk" />
+    <!-- Google Meet -->
+    <item component="ComponentInfo{com.google.android.apps.tachyon/com.google.android.apps.tachyon.MainActivity}" drawable="ic_meet" />
+    <!-- Google Messages -->
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}" drawable="ic_messages_google" />
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity}" drawable="ic_messages_google" />
+    <!-- Realme Messages -->
+    <item component="ComponentInfo{com.android.mms/com.android.mms.ui.ConversationList}" drawable="ic_messages_realme" />
+    <item component="ComponentInfo{com.coloros.mms/com.android.mms.ui.ConversationList}" drawable="ic_messages_realme" />
+    <item component="ComponentInfo{com.oplus.mms/com.android.mms.ui.ConversationList}" drawable="ic_messages_realme" />
+    <!-- Meta AI -->
+    <item component="ComponentInfo{com.facebook.stella/com.facebook.stella.MainActivity}" drawable="ic_meta_ai" />
+    <!-- Microsoft Designer -->
+    <item component="ComponentInfo{com.microsoft.designer/com.microsoft.designer.MainActivity}" drawable="ic_microsoft_designer" />
+    <!-- Mobile Harness -->
+    <item component="ComponentInfo{com.mobileharness.app/com.mobileharness.app.MainActivity}" drawable="ic_mobile_harness" />
+    <!-- Music Note -->
+    <item component="ComponentInfo{com.google.android.music/com.android.music.activitymanagement.TopLevelActivity}" drawable="ic_music_note" />
+    <item component="ComponentInfo{com.android.music/com.android.music.MusicBrowserActivity}" drawable="ic_music_note" />
+    <!-- Realme Music -->
+    <item component="ComponentInfo{com.heytap.music/com.heytap.music.MainActivity}" drawable="ic_music_vinyl" />
+    <item component="ComponentInfo{com.oppo.music/com.oppo.music.MainActivity}" drawable="ic_music_vinyl" />
+    <item component="ComponentInfo{com.coloros.music/com.coloros.music.MainActivity}" drawable="ic_music_vinyl" />
+    <!-- Realme My Files -->
+    <item component="ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.Main}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.oplus.filemanager/com.oplus.filemanager.Main}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.google.android.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_my_files" />
+    <!-- NASA -->
+    <item component="ComponentInfo{gov.nasa/gov.nasa.MainActivity}" drawable="ic_nasa" />
+    <!-- Netflix -->
+    <item component="ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.ui.launch.UIWebViewActivity}" drawable="ic_netflix" />
+    <!-- NetMirror -->
+    <item component="ComponentInfo{com.netmirror.app/com.netmirror.app.MainActivity}" drawable="ic_netmirror" />
+    <!-- Google News -->
+    <item component="ComponentInfo{com.google.android.apps.magazines/com.google.apps.dots.android.app.activity.CurrentsStartActivity}" drawable="ic_news" />
+    <!-- NotebookLM -->
+    <item component="ComponentInfo{com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivity}" drawable="ic_notebook_lm" />
+    <!-- Realme Notes -->
+    <item component="ComponentInfo{com.coloros.note/com.nearme.note.main.MainActivity}" drawable="ic_notes_realme" />
+    <item component="ComponentInfo{com.oplus.note/com.oplus.note.main.MainActivity}" drawable="ic_notes_realme" />
+    <item component="ComponentInfo{com.oneplus.note/com.oneplus.note.ui.MainActivity}" drawable="ic_notes_realme" />
+    <!-- Notion -->
+    <item component="ComponentInfo{notion.id/notion.id.MainActivity}" drawable="ic_notion" />
+    <!-- Obsidian -->
+    <item component="ComponentInfo{md.obsidian/md.obsidian.MainActivity}" drawable="ic_obsidian" />
+    <!-- Obsidian (Glass) -->
+    <item component="ComponentInfo{md.obsidian.glass/md.obsidian.glass.MainActivity}" drawable="ic_obsidian_glass" />
+    <!-- Open Camera -->
+    <item component="ComponentInfo{net.sourceforge.opencamera/net.sourceforge.opencamera.MainActivity}" drawable="ic_open_camera" />
+    <!-- Microsoft Outlook -->
+    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="ic_outlook" />
+    <!-- Google Password Manager -->
+    <item component="ComponentInfo{com.google.android.gms/com.google.android.gms.credential.manager.PasswordManagerActivity}" drawable="ic_passwords" />
+    <!-- Payoneer -->
+    <item component="ComponentInfo{com.payoneer.android/com.payoneer.android.MainActivity}" drawable="ic_payoneer" />
+    <item component="ComponentInfo{com.payoneer.android/com.payoneer.mobile.app.MainActivity}" drawable="ic_payoneer" />
+    <!-- Payoneer (Dual / Cloned) -->
+    <item component="ComponentInfo{com.payoneer.android.dual/com.payoneer.android.MainActivity}" drawable="ic_payoneer_papa" />
+    <item component="ComponentInfo{com.payoneer.papa/com.payoneer.papa.MainActivity}" drawable="ic_payoneer_papa" />
+    <!-- PDF Drive -->
+    <item component="ComponentInfo{com.pdfdrive.app/com.pdfdrive.app.MainActivity}" drawable="ic_pdf_drive" />
+    <!-- Google Phone -->
+    <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="ic_phone_google" />
+    <item component="ComponentInfo{com.google.android.dialer/com.android.dialer.main.impl.MainActivity}" drawable="ic_phone_google" />
+    <!-- Phone Manager -->
+    <item component="ComponentInfo{com.coloros.phonemanager/com.coloros.phonemanager.MainActivity}" drawable="ic_phone_manager" />
+    <item component="ComponentInfo{com.oplus.phonemanager/com.oplus.phonemanager.MainActivity}" drawable="ic_phone_manager" />
+    <item component="ComponentInfo{com.coloros.safecenter/com.coloros.safecenter.MainActivity}" drawable="ic_phone_manager" />
+    <!-- Realme Dialer (ODialer) -->
+    <item component="ComponentInfo{com.oplus.dialer/com.android.dialer.main.impl.MainActivity}" drawable="ic_phone_realme" />
+    <item component="ComponentInfo{com.coloros.dialer/com.android.dialer.main.impl.MainActivity}" drawable="ic_phone_realme" />
+    <item component="ComponentInfo{com.android.dialer/com.android.dialer.main.impl.MainActivity}" drawable="ic_phone_realme" />
+    <item component="ComponentInfo{com.oneplus.dialer/com.android.dialer.main.impl.MainActivity}" drawable="ic_phone_realme" />
+    <item component="ComponentInfo{com.android.incallui/com.android.incallui.DialtactsActivity}" drawable="ic_phone_realme" />
+    <!-- Google Photos -->
+    <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}" drawable="ic_photos_google" />
+    <!-- Realme Photos -->
+    <item component="ComponentInfo{com.coloros.gallery3d/com.oppo.gallery3d.app.Gallery}" drawable="ic_photos_realme" />
+    <item component="ComponentInfo{com.coloros.gallery3d/com.coloros.gallery3d.app.Gallery}" drawable="ic_photos_realme" />
+    <item component="ComponentInfo{com.oplus.gallery3d/com.oplus.gallery3d.app.Gallery}" drawable="ic_photos_realme" />
+    <item component="ComponentInfo{com.oneplus.gallery/com.oneplus.gallery.OPGalleryActivity}" drawable="ic_photos_realme" />
+    <!-- Pinterest -->
+    <item component="ComponentInfo{com.pinterest/com.pinterest.activity.PinterestActivity}" drawable="ic_pinterest" />
+    <!-- PixelLab -->
+    <item component="ComponentInfo{com.imaginstudio.imagetools.pixellab/com.imaginstudio.imagetools.pixellab.MainActivity}" drawable="ic_pixellab" />
+    <!-- Google Play Console -->
+    <item component="ComponentInfo{com.google.android.apps.playconsole/com.google.android.apps.playconsole.activity.MainActivity}" drawable="ic_play_console" />
+    <!-- Google Play Store -->
+    <item component="ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}" drawable="ic_play_store" />
+    <!-- YouTube Music -->
+    <item component="ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity}" drawable="ic_premium_music" />
+    <!-- YouTube -->
+    <item component="ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}" drawable="ic_premium_youtube" />
+    <item component="ComponentInfo{app.revanced.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}" drawable="ic_premium_youtube" />
+    <!-- Productive OS -->
+    <item component="ComponentInfo{com.productiveos.app/com.productiveos.app.MainActivity}" drawable="ic_productive_os" />
+    <!-- Pydroid 3 -->
+    <item component="ComponentInfo{ru.iiec.pydroid3/ru.iiec.pydroid3.MainActivity}" drawable="ic_pydroid_3" />
+    <!-- Qwen -->
+    <item component="ComponentInfo{com.aliyun.tongyi/com.aliyun.tongyi.MainActivity}" drawable="ic_qwen" />
+    <item component="ComponentInfo{ai.qwen.app/ai.qwen.app.MainActivity}" drawable="ic_qwen" />
+    <!-- Qwen Studio -->
+    <item component="ComponentInfo{ai.qwenlm.chat.android/ai.qwenlm.chat.android.MainActivity}" drawable="ic_qwen_studio" />
+    <item component="ComponentInfo{com.alibaba.qwen/com.alibaba.qwen.MainActivity}" drawable="ic_qwen_studio" />
+    <!-- ReadEra -->
+    <item component="ComponentInfo{org.readera/org.readera.MainActivity}" drawable="ic_readera" />
+    <item component="ComponentInfo{org.readera.premium/org.readera.MainActivity}" drawable="ic_readera" />
+    <!-- Recorder -->
+    <item component="ComponentInfo{com.coloros.soundrecorder/com.coloros.soundrecorder.SoundRecorder}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.MainActivity}" drawable="ic_recorder" />
+    <!-- Reddit -->
+    <item component="ComponentInfo{com.reddit.frontpage/com.reddit.frontpage.StartActivity}" drawable="ic_reddit" />
+    <!-- Respiro -->
+    <item component="ComponentInfo{com.respiro.app/com.respiro.app.MainActivity}" drawable="ic_respiro" />
+    <!-- Rev -->
+    <item component="ComponentInfo{com.rev.app/com.rev.app.MainActivity}" drawable="ic_rev" />
+    <!-- Ringside Launcher -->
+    <item component="ComponentInfo{com.ringside.launcher/com.ringside.launcher.MainActivity}" drawable="ic_ringside_launcher" />
+    <!-- SadaPay -->
+    <item component="ComponentInfo{com.sadapay.app/com.sadapay.app.MainActivity}" drawable="ic_sadapay" />
+    <!-- Personal Safety -->
+    <item component="ComponentInfo{com.google.android.apps.safetyhub/com.google.android.apps.safetyhub.LauncherActivity}" drawable="ic_safety" />
+    <!-- ScrollSnap -->
+    <item component="ComponentInfo{com.scrollsnap.app/com.scrollsnap.app.MainActivity}" drawable="ic_scrollsnap" />
+    <!-- Settings -->
+    <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="ic_settings" />
+    <!-- Shazam -->
+    <item component="ComponentInfo{com.shazam.android/com.shazam.android.activities.SplashActivity}" drawable="ic_shazam" />
+    <!-- Google Sheets -->
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_sheets" />
+    <!-- SIMOSA (Jazz World) -->
+    <item component="ComponentInfo{com.jazz.jazzworld/com.jazz.jazzworld.MainActivity}" drawable="ic_simosa" />
+    <!-- Sirat ul Jinan Quran & Tafsir -->
+    <item component="ComponentInfo{com.dawateislami.AlQuran.Translation/com.dawateislami.AlQuran.Translation.MainActivity}" drawable="ic_sira_tul_jinan" />
+    <!-- Slack -->
+    <item component="ComponentInfo{com.Slack/com.Slack.ui.HomeActivity}" drawable="ic_slack" />
+    <!-- Google Slides -->
+    <item component="ComponentInfo{com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_slides" />
+    <!-- Google Stitch -->
+    <item component="ComponentInfo{com.google.android.apps.stitch/com.google.android.apps.stitch.MainActivity}" drawable="ic_stitch" />
+    <!-- Study OS -->
+    <item component="ComponentInfo{com.studyos.app/com.studyos.app.MainActivity}" drawable="ic_study_os" />
+    <!-- Tamasha -->
+    <item component="ComponentInfo{com.spbtv.mobilinktv/com.spbtv.mobilinktv.MainActivity}" drawable="ic_tamasha" />
+    <item component="ComponentInfo{com.bd.tamashatv/com.bd.tamashatv.MainActivity}" drawable="ic_tamasha" />
+    <!-- Google Tasks -->
+    <item component="ComponentInfo{com.google.android.apps.tasks/com.google.android.apps.tasks.ui.TaskListsActivity}" drawable="ic_tasks" />
+    <!-- Theme Store -->
+    <item component="ComponentInfo{com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="ic_theme_store" />
+    <item component="ComponentInfo{com.heytap.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="ic_theme_store" />
+    <item component="ComponentInfo{com.nearme.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="ic_theme_store" />
+    <!-- Threads -->
+    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.mainactivity.BarcelonaActivity}" drawable="ic_threads" />
+    <!-- Time Balance -->
+    <item component="ComponentInfo{com.timebalance.app/com.timebalance.app.MainActivity}" drawable="ic_time_balance" />
+    <!-- Google Translate -->
+    <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}" drawable="ic_translate" />
+    <!-- UBL Digital -->
+    <item component="ComponentInfo{app.com.brd/app.com.brd.MainActivity}" drawable="ic_ubl_digital" />
+    <!-- Vibe -->
+    <item component="ComponentInfo{com.vibe.app/com.vibe.app.MainActivity}" drawable="ic_vibe" />
+    <!-- Vibes -->
+    <item component="ComponentInfo{com.vibes.social/com.vibes.social.MainActivity}" drawable="ic_vibes" />
+    <!-- Videos -->
+    <item component="ComponentInfo{com.coloros.video/com.coloros.video.VideoActivity}" drawable="ic_videos" />
+    <item component="ComponentInfo{com.heytap.video/com.heytap.video.MainActivity}" drawable="ic_videos" />
+    <item component="ComponentInfo{com.oplus.video/com.oplus.video.MainActivity}" drawable="ic_videos" />
+    <!-- WhatsApp Business -->
+    <item component="ComponentInfo{com.whatsapp.w4b/com.whatsapp.Main}" drawable="ic_wa_business" />
+    <item component="ComponentInfo{com.whatsapp.w4b/com.whatsapp.HomeActivity}" drawable="ic_wa_business" />
+    <!-- Google Wallet -->
+    <item component="ComponentInfo{com.google.android.apps.walletnfcrel/com.google.commerce.tapandpay.android.wallet.WalletActivity}" drawable="ic_wallet" />
+    <!-- Wan AI -->
+    <item component="ComponentInfo{com.alibaba.wan/com.alibaba.wan.MainActivity}" drawable="ic_wan" />
+    <!-- Weather -->
+    <item component="ComponentInfo{com.coloros.weather2/com.coloros.weather.main.view.WeatherMainActivity}" drawable="ic_weather" />
+    <item component="ComponentInfo{com.coloros.weather/com.coloros.weather.main.view.WeatherMainActivity}" drawable="ic_weather" />
+    <item component="ComponentInfo{com.oplus.weather/com.oplus.weather.MainActivity}" drawable="ic_weather" />
+    <!-- WhatsApp -->
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="ic_whatsapp" />
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}" drawable="ic_whatsapp" />
+    <!-- Whop -->
+    <item component="ComponentInfo{com.whop.whopapp/com.whop.whopapp.MainActivity}" drawable="ic_whop" />
+    <!-- Wikipedia -->
+    <item component="ComponentInfo{org.wikipedia/org.wikipedia.main.MainActivity}" drawable="ic_wikipedia" />
+    <!-- Windows App -->
+    <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.HomeActivity}" drawable="ic_windows_app" />
+    <!-- X (Twitter) -->
+    <item component="ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}" drawable="ic_x_twitter" />
+</resources>

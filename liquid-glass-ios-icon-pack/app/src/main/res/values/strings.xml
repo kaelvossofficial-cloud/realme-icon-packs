@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Liquid Glass iOS Icon Pack</string>
+    <string name="theme_title">Liquid Glass iOS Icon Pack</string>
+    <string name="theme_description">167 true semi-transparent RGBA Clear Light &amp; Smoked Obsidian Glass icons plus 167 Stretched Liquid Glass tiles.</string>
+    <string name="theme_author">Tahir Labs</string>
+    <string name="widget_clock_label">Liquid Glass Clock (1x2)</string>
+    <string name="widget_files_label">Liquid Glass Files (1x2)</string>
+    <string name="widget_notes_label">Liquid Glass Notes (1x2)</string>
+    <string name="widget_weather_label">Liquid Glass Weather (1x2)</string>
+    <string name="widget_gallery_label">Liquid Glass Gallery (2x1)</string>
+    <string name="widget_music_label">Liquid Glass Music (2x1)</string>
+    <string name="widget_gemini_label">Liquid Glass Gemini (2x1)</string>
+    <string name="widget_whatsapp_label">Liquid Glass WhatsApp (2x1)</string>
+    <string name="widget_custom_1x2_label">Liquid Glass Custom Tile (1x2)</string>
+    <string name="widget_custom_2x1_label">Liquid Glass Custom Tile (2x1)</string>
+</resources>

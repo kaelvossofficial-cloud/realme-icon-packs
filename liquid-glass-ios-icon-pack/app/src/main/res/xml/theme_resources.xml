@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Theme version="1">
+    <Label value="Liquid Glass iOS Icon Pack" />
+    <Wallpaper image="wallpaper_preview_hero" />
+    <LockScreenWallpaper image="st_clock_1x2" />
+    <ThemePreview image="st_clock_1x2" />
+    <ThemePreviewWork image="st_my_files_1x2" />
+    <ThemePreviewMenu image="st_gemini_2x1" />
+    <DockMenuAppIcon selector="ic_fallback_generic" />
+</Theme>
