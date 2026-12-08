@@ -4,16 +4,17 @@ Android icon pack projects & installable APKs for Realme / ColorOS and custom An
 
 ## Download APKs
 
-Download the latest APKs directly from the **[Releases page](https://github.com/kaelvossofficial-cloud/realme-icon-packs/releases/latest)**:
+Click a link below to download the installable APK directly:
 
-- **Liquid Glass iOS Icon Pack (`v1.0.0`)** — `LiquidGlassIosIconPack-v1.0.0.apk`
+- **[LiquidGlassIosIconPack-v1.0.0.apk](https://github.com/kaelvossofficial-cloud/realme-icon-packs/raw/main/releases/LiquidGlassIosIconPack-v1.0.0.apk)** (29 MB)
   - 167 Day + 167 Night `1x1` icons
   - 167 Day + 167 Night stretched `1x2` / `2x1` tiles
   - 5 new-app templates & 10 widget presets
-- **Starry Caveat Icon Pack (`v2.1.0`)** — `StarryCaveatIconPack-v2.1.0.apk`
+- **[StarryCaveatIconPack-v2.1.0.apk](https://github.com/kaelvossofficial-cloud/realme-icon-packs/raw/main/releases/StarryCaveatIconPack-v2.1.0.apk)** (26 MB)
 
 ## Repository Structure
 
+- [`releases/`](releases/) — Prebuilt, v2-signed installable APKs
 - [`liquid-glass-ios-icon-pack/`](liquid-glass-ios-icon-pack/) — Liquid Glass iOS Icon Pack Android project
 - [`starry-caveat-icon-pack/`](starry-caveat-icon-pack/) — Starry Caveat Icon Pack Android project (also provides shared `APP_MAPPINGS` for `sync_assets.py`)
 
