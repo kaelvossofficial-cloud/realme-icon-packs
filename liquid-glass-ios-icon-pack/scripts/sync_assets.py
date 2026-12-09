@@ -21,6 +21,10 @@ SRC_ROOT = Path(
 P1 = SRC_ROOT / "extracted_p1"
 P2 = SRC_ROOT / "extracted_p2"
 P3 = SRC_ROOT / "extracted_p3"
+P5_ADDON = Path(
+    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/"
+    "a6fce0b0-0813-4a4a-a027-588ea589dfa3/scratch/addons/liquid_p5"
+)
 
 PROJECT_ROOT = Path("/home/antigravity/liquid-glass-ios-icon-pack")
 MAIN_DIR = PROJECT_ROOT / "app" / "src" / "main"
@@ -115,6 +119,44 @@ def copy_png_assets_and_enrich_manifest(manifest: dict) -> dict:
 
     # Wallpaper preview hero asset
     shutil.copy2(P1 / "WALLPAPER_PREVIEW.png", NODPI_DIR / "wallpaper_preview_hero.png")
+
+    # Part 5 Add-on: Wallpapers, QS Icons, UI Components, System UI Preview
+    for sub in ["wallpapers", "qs_icons", "ui_components"]:
+        dst = ASSETS_DIR / sub
+        if dst.exists():
+            shutil.rmtree(dst)
+        shutil.copytree(P5_ADDON / sub, dst)
+    shutil.copy2(
+        P5_ADDON / "previews" / "liquid_glass_system_ui_day_night_preview.png",
+        ASSETS_DIR / "system_ui_preview.png",
+    )
+
+    # Generate monochrome alpha-only white TileService icons (96x96) from qs_icons/night_active
+    qs_map = {
+        "ic_qs_auto_wallpaper": "dark_mode.png",
+        "ic_qs_torch": "torch.png",
+        "ic_qs_dnd": "dnd_moon.png",
+        "ic_qs_focus": "focus.png",
+        "ic_qs_eye_comfort": "eye_comfort.png",
+        "ic_qs_gt_mode": "gt_mode.png",
+        "ic_qs_screen_record": "screen_record.png",
+    }
+    for res_name, fname in qs_map.items():
+        with Image.open(P5_ADDON / "qs_icons" / "night_active" / fname).convert("RGBA") as im:
+            w, h = im.size
+            px = im.load()
+            mono = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+            mpx = mono.load()
+            for y in range(h):
+                for x in range(w):
+                    r, g, b, a = px[x, y]
+                    if a < 20:
+                        continue
+                    dist_center = ((x - w / 2) ** 2 + (y - h / 2) ** 2) ** 0.5
+                    # Bright white glyph inside center icon disk
+                    if dist_center < w * 0.34 and r > 215 and g > 215 and b > 215:
+                        mpx[x, y] = (255, 255, 255, a)
+            mono.resize((96, 96), Image.Resampling.LANCZOS).save(DRAWABLE_DIR / f"{res_name}.png", "PNG")
 
     # Enrich manifest.json with icons_stretched
     enriched = dict(manifest)
@@ -228,9 +270,8 @@ def generate_xml_files(manifest: dict, app_mappings: dict, categories_order: lis
         '<?xml version="1.0" encoding="utf-8"?>',
         "<resources>",
         '    <iconback img1="iconback" />',
-        '    <iconmask img1="iconmask" />',
         '    <iconupon img1="iconupon" />',
-        '    <scale factor="0.72" />',
+        '    <scale factor="0.68" />',
         "",
     ]
 
@@ -304,6 +345,18 @@ def generate_xml_files(manifest: dict, app_mappings: dict, categories_order: lis
 </Theme>
 """
     (XML_DIR / "theme_resources.xml").write_text(theme_res, encoding="utf-8")
+    (ASSETS_DIR / "theme_resources.xml").write_text(theme_res, encoding="utf-8")
+
+    acc_xml = """<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRequestFilterKeyEvents"
+    android:canRequestFilterKeyEvents="true"
+    android:description="@string/volume_hud_service_desc"
+    android:notificationTimeout="50" />
+"""
+    (XML_DIR / "accessibility_volume_config.xml").write_text(acc_xml, encoding="utf-8")
 
     colors_xml = """<?xml version="1.0" encoding="utf-8"?>
 <resources>
@@ -321,7 +374,7 @@ def generate_xml_files(manifest: dict, app_mappings: dict, categories_order: lis
 <resources>
     <string name="app_name">Liquid Glass iOS Icon Pack</string>
     <string name="theme_title">Liquid Glass iOS Icon Pack</string>
-    <string name="theme_description">167 true semi-transparent RGBA Clear Light &amp; Smoked Obsidian Glass icons plus 167 Stretched Liquid Glass tiles.</string>
+    <string name="theme_description">167 true semi-transparent RGBA Clear Light &amp; Smoked Obsidian Glass icons, 167 Stretched Liquid Glass tiles, Auto Day/Night Wallpapers, and Custom System UI.</string>
     <string name="theme_author">Tahir Labs</string>
     <string name="widget_clock_label">Liquid Glass Clock (1x2)</string>
     <string name="widget_files_label">Liquid Glass Files (1x2)</string>
@@ -333,6 +386,15 @@ def generate_xml_files(manifest: dict, app_mappings: dict, categories_order: lis
     <string name="widget_whatsapp_label">Liquid Glass WhatsApp (2x1)</string>
     <string name="widget_custom_1x2_label">Liquid Glass Custom Tile (1x2)</string>
     <string name="widget_custom_2x1_label">Liquid Glass Custom Tile (2x1)</string>
+    <string name="qs_auto_wallpaper">Liquid Glass Wallpaper</string>
+    <string name="qs_torch">Glass Torch</string>
+    <string name="qs_dnd">Glass DND</string>
+    <string name="qs_focus">Glass Focus</string>
+    <string name="qs_eye_comfort">Eye Comfort</string>
+    <string name="qs_gt_mode">GT / Performance</string>
+    <string name="qs_screen_record">Screen Record</string>
+    <string name="volume_hud_service_label">Liquid Glass Volume HUD</string>
+    <string name="volume_hud_service_desc">Optional translucent Liquid Glass Volume Panel overlay synced to Day/Night mode when pressing volume keys.</string>
 </resources>
 """
     (VALUES_DIR / "strings.xml").write_text(strings_xml, encoding="utf-8")

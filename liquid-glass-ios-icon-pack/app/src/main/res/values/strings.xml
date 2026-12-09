@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Liquid Glass iOS Icon Pack</string>
     <string name="theme_title">Liquid Glass iOS Icon Pack</string>
-    <string name="theme_description">167 true semi-transparent RGBA Clear Light &amp; Smoked Obsidian Glass icons plus 167 Stretched Liquid Glass tiles.</string>
+    <string name="theme_description">167 true semi-transparent RGBA Clear Light &amp; Smoked Obsidian Glass icons, 167 Stretched Liquid Glass tiles, Auto Day/Night Wallpapers, and Custom System UI.</string>
     <string name="theme_author">Tahir Labs</string>
     <string name="widget_clock_label">Liquid Glass Clock (1x2)</string>
     <string name="widget_files_label">Liquid Glass Files (1x2)</string>
@@ -14,4 +14,13 @@
     <string name="widget_whatsapp_label">Liquid Glass WhatsApp (2x1)</string>
     <string name="widget_custom_1x2_label">Liquid Glass Custom Tile (1x2)</string>
     <string name="widget_custom_2x1_label">Liquid Glass Custom Tile (2x1)</string>
+    <string name="qs_auto_wallpaper">Liquid Glass Wallpaper</string>
+    <string name="qs_torch">Glass Torch</string>
+    <string name="qs_dnd">Glass DND</string>
+    <string name="qs_focus">Glass Focus</string>
+    <string name="qs_eye_comfort">Eye Comfort</string>
+    <string name="qs_gt_mode">GT / Performance</string>
+    <string name="qs_screen_record">Screen Record</string>
+    <string name="volume_hud_service_label">Liquid Glass Volume HUD</string>
+    <string name="volume_hud_service_desc">Optional translucent Liquid Glass Volume Panel overlay synced to Day/Night mode when pressing volume keys.</string>
 </resources>

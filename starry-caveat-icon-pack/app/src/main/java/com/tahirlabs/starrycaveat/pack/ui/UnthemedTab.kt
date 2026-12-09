@@ -102,14 +102,14 @@ fun UnthemedTab(
                     ) {
                         Icon(Icons.Default.Shield, contentDescription = null)
                         Text(
-                            text = "3-Layer Fallback Active",
+                            text = "2-Layer Frame Fallback Active",
                             style = MaterialTheme.typography.titleMedium,
                         )
                     }
                     Spacer(Modifier.height(6.dp))
                     Text(
                         text = "${packData.themedPackages.size} mapped packages · ${unthemedApps.size} installed unthemed apps detected. " +
-                            "Launchers automatically wrap unthemed apps with iconback/iconmask/iconupon (0.72 scale), while live Caveat Monochrome previews are generated below.",
+                            "Launchers frame unthemed icons using iconback + iconupon (0.68 scale, keeping every original icon clearly visible) and copy exact ComponentInfo below.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )

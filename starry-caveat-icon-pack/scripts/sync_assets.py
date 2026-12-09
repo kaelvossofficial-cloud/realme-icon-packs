@@ -18,11 +18,17 @@ SRC_ROOT = Path(
 P1 = SRC_ROOT / "extracted_p1"
 P2 = SRC_ROOT / "extracted_p2"
 
+P4_ADDON = Path(
+    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/"
+    "a6fce0b0-0813-4a4a-a027-588ea589dfa3/scratch/addons/starry_p4"
+)
+
 PROJECT_ROOT = Path("/home/antigravity/starry-caveat-icon-pack")
 MAIN_DIR = PROJECT_ROOT / "app" / "src" / "main"
 RES_DIR = MAIN_DIR / "res"
 ASSETS_DIR = MAIN_DIR / "assets"
 
+DRAWABLE_DIR = RES_DIR / "drawable"
 NODPI_DIR = RES_DIR / "drawable-nodpi"
 NIGHT_NODPI_DIR = RES_DIR / "drawable-night-nodpi"
 XML_DIR = RES_DIR / "xml"
@@ -38,6 +44,7 @@ def to_drawable_name(slug: str) -> str:
 
 def ensure_dirs():
     for d in [
+        DRAWABLE_DIR,
         NODPI_DIR,
         NIGHT_NODPI_DIR,
         XML_DIR,
@@ -85,6 +92,49 @@ def copy_png_assets(manifest: dict):
 
     # Copy manifest.json to assets
     shutil.copy2(P1 / "manifest.json", ASSETS_DIR / "manifest.json")
+
+    # Part 4 Add-on: Wallpapers, QS Icons, UI Components, System UI Preview
+    for sub in ["wallpapers", "qs_icons", "ui_components"]:
+        dst = ASSETS_DIR / sub
+        if dst.exists():
+            shutil.rmtree(dst)
+        shutil.copytree(P4_ADDON / sub, dst)
+    shutil.copy2(
+        P4_ADDON / "previews" / "starry_caveat_system_ui_day_night_preview.png",
+        ASSETS_DIR / "system_ui_preview.png",
+    )
+
+    # Generate monochrome alpha-only white TileService icons (96x96) from qs_icons/day_active
+    qs_map = {
+        "ic_qs_auto_wallpaper": "dark_mode.png",
+        "ic_qs_torch": "torch.png",
+        "ic_qs_dnd": "dnd_moon.png",
+        "ic_qs_focus": "focus.png",
+        "ic_qs_eye_comfort": "eye_comfort.png",
+        "ic_qs_gt_mode": "gt_mode.png",
+        "ic_qs_screen_record": "screen_record.png",
+    }
+    for res_name, fname in qs_map.items():
+        with Image.open(P4_ADDON / "qs_icons" / "day_active" / fname).convert("RGBA") as im:
+            w, h = im.size
+            px = im.load()
+            mono = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+            mpx = mono.load()
+            # In starry day_active, glyph is cream/light on dark circle or dark on cream circle:
+            # Extract foreground glyph relative to corner pixel
+            corner_lum = sum(px[2, 2][:3]) / 3.0
+            for y in range(h):
+                for x in range(w):
+                    r, g, b, a = px[x, y]
+                    if a < 20:
+                        continue
+                    lum = (r + g + b) / 3.0
+                    dist_center = ((x - w / 2) ** 2 + (y - h / 2) ** 2) ** 0.5
+                    # Keep only contrasting glyph pixels inside the inner 76% circle
+                    if dist_center < w * 0.36 and abs(lum - corner_lum) > 55:
+                        mpx[x, y] = (255, 255, 255, a)
+            mono.resize((96, 96), Image.Resampling.LANCZOS).save(DRAWABLE_DIR / f"{res_name}.png", "PNG")
+
 
 
 def create_launcher_icons():
@@ -203,6 +253,10 @@ APP_MAPPINGS = {
         [
             "com.microsoft.copilot/com.microsoft.copilot.MainActivity",
             "com.microsoft.copilot/com.microsoft.sapphire.app.MainActivity",
+            "com.microsoft.copilot/com.microsoft.sapphire.app.SapphireActivity",
+            "com.microsoft.copilot/com.microsoft.sapphire.app.LauncherActivity",
+            "com.microsoft.copilot/com.microsoft.copilot.SplashActivity",
+            "com.microsoft.copilot/com.microsoft.copilot.ui.MainActivity",
         ],
     ),
     "copilot_legacy": (
@@ -302,6 +356,7 @@ APP_MAPPINGS = {
         "AI & Assistants",
         [
             "com.aliyun.tongyi/com.aliyun.tongyi.MainActivity",
+            "com.aliyun.tongyi/com.aliyun.tongyi.SplashActivity",
             "ai.qwen.app/ai.qwen.app.MainActivity",
         ],
     ),
@@ -310,6 +365,7 @@ APP_MAPPINGS = {
         "AI & Assistants",
         [
             "ai.qwenlm.chat.android/ai.qwenlm.chat.android.MainActivity",
+            "ai.qwenlm.chat.android/ai.qwenlm.chat.android.SplashActivity",
             "com.alibaba.qwen/com.alibaba.qwen.MainActivity",
         ],
     ),
@@ -343,8 +399,7 @@ APP_MAPPINGS = {
             "com.coloros.filemanager/com.coloros.filemanager.Main",
             "com.oplus.filemanager/com.oplus.filemanager.Main",
             "com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity",
-            "com.android.documentsui/com.android.documentsui.LauncherActivity",
-            "com.google.android.documentsui/com.android.documentsui.files.FilesActivity",
+            "com.coloros.filemanager/com.coloros.filemanager.MainActivity",
         ],
     ),
     "camera": (
@@ -404,6 +459,7 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.tahirlabs.apps/com.tahirlabs.apps.MainActivity",
+            "com.tahirlabs.starrycaveat.pack/com.tahirlabs.starrycaveat.pack.MainActivity",
         ],
     ),
     "browser": (
@@ -430,6 +486,7 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock",
+            "com.oplus.alarmclock/com.oplus.alarmclock.AlarmClock",
             "com.oneplus.deskclock/com.oneplus.deskclock.DeskClock",
             "com.google.android.deskclock/com.android.deskclock.DeskClock",
             "com.android.deskclock/com.android.deskclock.DeskClock",
@@ -456,6 +513,11 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "cn.wps.moffice_eng/cn.wps.moffice.documentmanager.PreStartActivity",
+            "cn.wps.moffice_eng/cn.wps.moffice.main.local.home.PadHomeActivity",
+            "com.android.documentsui/com.android.documentsui.LauncherActivity",
+            "com.android.documentsui/com.android.documentsui.files.FilesActivity",
+            "com.google.android.documentsui/com.android.documentsui.LauncherActivity",
+            "com.google.android.documentsui/com.android.documentsui.files.FilesActivity",
             "com.tahirlabs.documents/com.tahirlabs.documents.MainActivity",
         ],
     ),
@@ -1002,7 +1064,13 @@ APP_MAPPINGS = {
         "Productivity & Dev",
         [
             "com.merriamwebster/com.merriamwebster.MainActivity",
+            "com.merriamwebster/com.merriamwebster.SplashActivity",
             "com.dictionary/com.dictionary.SplashActivity",
+            "com.dictionary/com.dictionary.MainActivity",
+            "com.coloros.dictionary/com.coloros.dictionary.MainActivity",
+            "com.oplus.dictionary/com.oplus.dictionary.MainActivity",
+            "com.vocabulary.app/com.vocabulary.app.MainActivity",
+            "livio.pack.lang.en_US/livio.pack.lang.en_US.Dictionary",
         ],
     ),
     "doodlewake": (
@@ -1053,7 +1121,10 @@ APP_MAPPINGS = {
     "liquid_glass_app": (
         "Liquid Glass",
         "Productivity & Dev",
-        ["com.liquidglass.app/com.liquidglass.app.MainActivity"],
+        [
+            "com.tahirlabs.liquidglass.ios.pack/com.tahirlabs.liquidglass.ios.pack.MainActivity",
+            "com.liquidglass.app/com.liquidglass.app.MainActivity",
+        ],
     ),
     "mobile_harness": (
         "Mobile Harness",
@@ -1128,7 +1199,11 @@ APP_MAPPINGS = {
     "windows_app": (
         "Windows App",
         "Productivity & Dev",
-        ["com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.HomeActivity"],
+        [
+            "com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.HomeActivity",
+            "com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.MainActivity",
+            "com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.SplashActivity",
+        ],
     ),
 
     # === Media, Entertainment & Reading ===
@@ -1201,15 +1276,14 @@ def generate_xml_files(manifest: dict):
         f"Mismatch! Missing: {manifest_slugs - mapped_slugs}, Extra: {mapped_slugs - manifest_slugs}"
     )
 
-    # 1. appfilter.xml
+    # 1. appfilter.xml (no DST_OUT iconmask so ColorOS/Realme UI never erases icon centers!)
     seen_components = set()
     appfilter_lines = [
         '<?xml version="1.0" encoding="utf-8"?>',
         "<resources>",
         '    <iconback img1="iconback" />',
-        '    <iconmask img1="iconmask" />',
         '    <iconupon img1="iconupon" />',
-        '    <scale factor="0.72" />',
+        '    <scale factor="0.68" />',
         "",
     ]
 
@@ -1285,7 +1359,21 @@ def generate_xml_files(manifest: dict):
         "    <DockMenuAppIcon selector=\"ic_fallback_generic\" />",
         "</Theme>",
     ]
-    (XML_DIR / "theme_resources.xml").write_text("\n".join(theme_res_lines) + "\n", encoding="utf-8")
+    theme_res_content = "\n".join(theme_res_lines) + "\n"
+    (XML_DIR / "theme_resources.xml").write_text(theme_res_content, encoding="utf-8")
+    (ASSETS_DIR / "theme_resources.xml").write_text(theme_res_content, encoding="utf-8")
+
+    # Accessibility service XML for optional Themed Volume Panel HUD
+    acc_xml = """<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRequestFilterKeyEvents"
+    android:canRequestFilterKeyEvents="true"
+    android:description="@string/volume_hud_service_desc"
+    android:notificationTimeout="50" />
+"""
+    (XML_DIR / "accessibility_volume_config.xml").write_text(acc_xml, encoding="utf-8")
 
     # 5. values/colors.xml, strings.xml, themes.xml, values-night/themes.xml
     colors_xml = """<?xml version="1.0" encoding="utf-8"?>
@@ -1304,7 +1392,7 @@ def generate_xml_files(manifest: dict):
 <resources>
     <string name="app_name">Starry Caveat Icon Pack</string>
     <string name="theme_title">Starry Caveat Icon Pack</string>
-    <string name="theme_description">167 hand-drawn Caveat Light &amp; Night icons plus Creative Stretched Mode tiles for Realme UI &amp; ColorOS.</string>
+    <string name="theme_description">167 hand-drawn Caveat Light &amp; Night icons, Creative Stretched Mode tiles, Auto Day/Night Wallpapers, and Custom System UI for Realme UI &amp; ColorOS.</string>
     <string name="theme_author">Tahir Labs</string>
     <string name="widget_clock_label">Starry Clock (1x2)</string>
     <string name="widget_files_label">Starry My Files (1x2)</string>
@@ -1314,6 +1402,15 @@ def generate_xml_files(manifest: dict):
     <string name="widget_weather_label">Starry Weather (2x1)</string>
     <string name="widget_custom_1x2_label">Starry Custom Tile (1x2)</string>
     <string name="widget_custom_2x1_label">Starry Custom Tile (2x1)</string>
+    <string name="qs_auto_wallpaper">Starry Wallpaper Mode</string>
+    <string name="qs_torch">Starry Torch</string>
+    <string name="qs_dnd">Starry DND</string>
+    <string name="qs_focus">Starry Focus</string>
+    <string name="qs_eye_comfort">Eye Comfort</string>
+    <string name="qs_gt_mode">GT / Performance</string>
+    <string name="qs_screen_record">Screen Record</string>
+    <string name="volume_hud_service_label">Starry Caveat Volume HUD</string>
+    <string name="volume_hud_service_desc">Optional themed Starry Caveat Volume Panel overlay synced to Day/Night mode when pressing volume keys.</string>
 </resources>
 """
     (VALUES_DIR / "strings.xml").write_text(strings_xml, encoding="utf-8")

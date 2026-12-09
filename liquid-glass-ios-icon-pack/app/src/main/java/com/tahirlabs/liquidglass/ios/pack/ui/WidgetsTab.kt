@@ -40,6 +40,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.tahirlabs.liquidglass.ios.pack.data.PackData
+import com.tahirlabs.liquidglass.ios.pack.data.PackRepository
 import com.tahirlabs.liquidglass.ios.pack.data.StretchedTile
 import com.tahirlabs.liquidglass.ios.pack.theme.GlassWallpaperBackdrop
 import com.tahirlabs.liquidglass.ios.pack.widgets.ClockGlassWidgetReceiver
@@ -171,7 +172,7 @@ fun WidgetsTab(
                     )
                     Spacer(Modifier.height(4.dp))
                     Text(
-                        text = "Translucent Clear Light & Smoked Obsidian Jetpack Glance widgets clipped to 28dp pills so your home-screen wallpaper shines behind every tile.",
+                        text = "Note: Realme's native drag-resize handle stretches only the outer card around a 1x1 icon. Use any tile below (or tap 'Use in Custom 1x2 / 2x1') to place genuine full-bleed translucent 1x2 / 2x1 tiles on your home screen.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -183,10 +184,13 @@ fun WidgetsTab(
                         OutlinedButton(
                             onClick = {
                                 requestPinWidget(
-                                    context,
-                                    CustomVerticalGlassWidgetReceiver::class.java,
-                                    "Custom Liquid Glass 1x2",
-                                    onShowMessage,
+                                    context = context,
+                                    receiverClass = CustomVerticalGlassWidgetReceiver::class.java,
+                                    label = "Custom Liquid Glass 1x2",
+                                    orientation = "1x2",
+                                    drawableName = null,
+                                    targetPackages = emptyList(),
+                                    onShowMessage = onShowMessage,
                                 )
                             },
                             modifier = Modifier.weight(1f),
@@ -196,10 +200,13 @@ fun WidgetsTab(
                         OutlinedButton(
                             onClick = {
                                 requestPinWidget(
-                                    context,
-                                    CustomHorizontalGlassWidgetReceiver::class.java,
-                                    "Custom Liquid Glass 2x1",
-                                    onShowMessage,
+                                    context = context,
+                                    receiverClass = CustomHorizontalGlassWidgetReceiver::class.java,
+                                    label = "Custom Liquid Glass 2x1",
+                                    orientation = "2x1",
+                                    drawableName = null,
+                                    targetPackages = emptyList(),
+                                    onShowMessage = onShowMessage,
                                 )
                             },
                             modifier = Modifier.weight(1f),
@@ -257,7 +264,15 @@ fun WidgetsTab(
                     previewNight = previewNight,
                     backdrop = backdrop,
                     onPin = {
-                        requestPinWidget(context, spec.receiverClass, spec.title, onShowMessage)
+                        requestPinWidget(
+                            context = context,
+                            receiverClass = spec.receiverClass,
+                            label = spec.title,
+                            orientation = spec.sizeLabel,
+                            drawableName = null,
+                            targetPackages = emptyList(),
+                            onShowMessage = onShowMessage,
+                        )
                     },
                 )
             }
@@ -273,7 +288,15 @@ fun WidgetsTab(
                         } else {
                             CustomHorizontalGlassWidgetReceiver::class.java
                         }
-                        requestPinWidget(context, receiver, "${tile.displayName} (${tile.orientation})", onShowMessage)
+                        requestPinWidget(
+                            context = context,
+                            receiverClass = receiver,
+                            label = "${tile.displayName} (${tile.orientation})",
+                            orientation = tile.orientation,
+                            drawableName = tile.drawableName,
+                            targetPackages = tile.defaultPackages,
+                            onShowMessage = onShowMessage,
+                        )
                     },
                 )
             }
@@ -383,12 +406,63 @@ private fun requestPinWidget(
     context: android.content.Context,
     receiverClass: Class<*>,
     label: String,
+    orientation: String,
+    drawableName: String?,
+    targetPackages: List<String>,
     onShowMessage: (String) -> Unit,
 ) {
+    val resolvedPkg = targetPackages.firstOrNull {
+        PackRepository.isPackageInstalled(context.packageManager, it)
+    } ?: targetPackages.joinToString(",")
+
+    var successCallback: android.app.PendingIntent? = null
+    if (!drawableName.isNullOrBlank()) {
+        com.tahirlabs.liquidglass.ios.pack.widgets.CustomGlassPendingStore.savePending(
+            context = context,
+            orientation = orientation,
+            drawableName = drawableName,
+            targetPackage = resolvedPkg,
+            label = label,
+        )
+        val callbackIntent = android.content.Intent(
+            context,
+            com.tahirlabs.liquidglass.ios.pack.widgets.PinWidgetSuccessReceiver::class.java,
+        ).apply {
+            putExtra(
+                com.tahirlabs.liquidglass.ios.pack.widgets.PinWidgetSuccessReceiver.EXTRA_DRAWABLE_NAME,
+                drawableName,
+            )
+            putExtra(
+                com.tahirlabs.liquidglass.ios.pack.widgets.PinWidgetSuccessReceiver.EXTRA_TARGET_PACKAGE,
+                resolvedPkg,
+            )
+            putExtra(
+                com.tahirlabs.liquidglass.ios.pack.widgets.PinWidgetSuccessReceiver.EXTRA_LABEL,
+                label,
+            )
+            putExtra(
+                com.tahirlabs.liquidglass.ios.pack.widgets.PinWidgetSuccessReceiver.EXTRA_ORIENTATION,
+                orientation,
+            )
+        }
+        val flags = android.app.PendingIntent.FLAG_UPDATE_CURRENT or
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
+                android.app.PendingIntent.FLAG_MUTABLE
+            } else {
+                0
+            }
+        successCallback = android.app.PendingIntent.getBroadcast(
+            context,
+            drawableName.hashCode(),
+            callbackIntent,
+            flags,
+        )
+    }
+
     val awm = AppWidgetManager.getInstance(context)
     if (awm.isRequestPinAppWidgetSupported) {
         val provider = ComponentName(context, receiverClass)
-        val ok = runCatching { awm.requestPinAppWidget(provider, null, null) }.getOrDefault(false)
+        val ok = runCatching { awm.requestPinAppWidget(provider, null, successCallback) }.getOrDefault(false)
         if (ok) {
             onShowMessage("Confirm placing $label on your home screen.")
             return

@@ -40,6 +40,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.tahirlabs.starrycaveat.pack.data.PackData
+import com.tahirlabs.starrycaveat.pack.data.PackRepository
 import com.tahirlabs.starrycaveat.pack.data.StretchedTile
 import com.tahirlabs.starrycaveat.pack.widgets.ClockStretchedWidgetReceiver
 import com.tahirlabs.starrycaveat.pack.widgets.CustomHorizontalStretchedWidgetReceiver
@@ -151,7 +152,7 @@ fun WidgetsTab(
                     )
                     Spacer(Modifier.height(4.dp))
                     Text(
-                        text = "Jetpack Glance widgets with 28dp rounded pill corners that switch automatically between Light & Night and launch your app on tap.",
+                        text = "Note: Realme's native drag-resize handle stretches only the outer card around a 1x1 icon. Use any tile below (or tap 'Use in Custom 1x2 / 2x1') to place genuine full-bleed stretched tiles on your home screen.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -163,10 +164,13 @@ fun WidgetsTab(
                         OutlinedButton(
                             onClick = {
                                 requestPinWidget(
-                                    context,
-                                    CustomVerticalStretchedWidgetReceiver::class.java,
-                                    "Custom 1x2 Stretched Tile",
-                                    onShowMessage,
+                                    context = context,
+                                    receiverClass = CustomVerticalStretchedWidgetReceiver::class.java,
+                                    label = "Custom 1x2 Stretched Tile",
+                                    orientation = "1x2",
+                                    drawableName = null,
+                                    targetPackages = emptyList(),
+                                    onShowMessage = onShowMessage,
                                 )
                             },
                             modifier = Modifier.weight(1f),
@@ -176,10 +180,13 @@ fun WidgetsTab(
                         OutlinedButton(
                             onClick = {
                                 requestPinWidget(
-                                    context,
-                                    CustomHorizontalStretchedWidgetReceiver::class.java,
-                                    "Custom 2x1 Stretched Tile",
-                                    onShowMessage,
+                                    context = context,
+                                    receiverClass = CustomHorizontalStretchedWidgetReceiver::class.java,
+                                    label = "Custom 2x1 Stretched Tile",
+                                    orientation = "2x1",
+                                    drawableName = null,
+                                    targetPackages = emptyList(),
+                                    onShowMessage = onShowMessage,
                                 )
                             },
                             modifier = Modifier.weight(1f),
@@ -236,7 +243,15 @@ fun WidgetsTab(
                     spec = spec,
                     previewNight = previewNight,
                     onPin = {
-                        requestPinWidget(context, spec.receiverClass, spec.title, onShowMessage)
+                        requestPinWidget(
+                            context = context,
+                            receiverClass = spec.receiverClass,
+                            label = spec.title,
+                            orientation = spec.sizeLabel,
+                            drawableName = null,
+                            targetPackages = emptyList(),
+                            onShowMessage = onShowMessage,
+                        )
                     },
                 )
             }
@@ -251,7 +266,15 @@ fun WidgetsTab(
                         } else {
                             CustomHorizontalStretchedWidgetReceiver::class.java
                         }
-                        requestPinWidget(context, receiver, "${tile.displayName} (${tile.orientation})", onShowMessage)
+                        requestPinWidget(
+                            context = context,
+                            receiverClass = receiver,
+                            label = "${tile.displayName} (${tile.orientation})",
+                            orientation = tile.orientation,
+                            drawableName = tile.drawableName,
+                            targetPackages = tile.defaultPackages,
+                            onShowMessage = onShowMessage,
+                        )
                     },
                 )
             }
@@ -357,12 +380,63 @@ private fun requestPinWidget(
     context: android.content.Context,
     receiverClass: Class<*>,
     label: String,
+    orientation: String,
+    drawableName: String?,
+    targetPackages: List<String>,
     onShowMessage: (String) -> Unit,
 ) {
+    val resolvedPkg = targetPackages.firstOrNull {
+        PackRepository.isPackageInstalled(context.packageManager, it)
+    } ?: targetPackages.joinToString(",")
+
+    var successCallback: android.app.PendingIntent? = null
+    if (!drawableName.isNullOrBlank()) {
+        com.tahirlabs.starrycaveat.pack.widgets.CustomWidgetPendingStore.savePending(
+            context = context,
+            orientation = orientation,
+            drawableName = drawableName,
+            targetPackage = resolvedPkg,
+            label = label,
+        )
+        val callbackIntent = android.content.Intent(
+            context,
+            com.tahirlabs.starrycaveat.pack.widgets.PinWidgetSuccessReceiver::class.java,
+        ).apply {
+            putExtra(
+                com.tahirlabs.starrycaveat.pack.widgets.PinWidgetSuccessReceiver.EXTRA_DRAWABLE_NAME,
+                drawableName,
+            )
+            putExtra(
+                com.tahirlabs.starrycaveat.pack.widgets.PinWidgetSuccessReceiver.EXTRA_TARGET_PACKAGE,
+                resolvedPkg,
+            )
+            putExtra(
+                com.tahirlabs.starrycaveat.pack.widgets.PinWidgetSuccessReceiver.EXTRA_LABEL,
+                label,
+            )
+            putExtra(
+                com.tahirlabs.starrycaveat.pack.widgets.PinWidgetSuccessReceiver.EXTRA_ORIENTATION,
+                orientation,
+            )
+        }
+        val flags = android.app.PendingIntent.FLAG_UPDATE_CURRENT or
+            if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.S) {
+                android.app.PendingIntent.FLAG_MUTABLE
+            } else {
+                0
+            }
+        successCallback = android.app.PendingIntent.getBroadcast(
+            context,
+            drawableName.hashCode(),
+            callbackIntent,
+            flags,
+        )
+    }
+
     val awm = AppWidgetManager.getInstance(context)
     if (awm.isRequestPinAppWidgetSupported) {
         val provider = ComponentName(context, receiverClass)
-        val ok = runCatching { awm.requestPinAppWidget(provider, null, null) }.getOrDefault(false)
+        val ok = runCatching { awm.requestPinAppWidget(provider, null, successCallback) }.getOrDefault(false)
         if (ok) {
             onShowMessage("Confirm placing $label on your home screen.")
             return

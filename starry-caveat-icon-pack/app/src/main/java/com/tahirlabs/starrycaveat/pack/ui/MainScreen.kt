@@ -9,6 +9,8 @@ import androidx.compose.material.icons.filled.AutoAwesomeMosaic
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.LightMode
+import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material.icons.filled.Wallpaper
 import androidx.compose.material.icons.filled.Widgets
 import androidx.compose.material3.Badge
 import androidx.compose.material3.BadgedBox
@@ -98,6 +100,24 @@ fun MainScreen(
                     titleContentColor = MaterialTheme.colorScheme.onBackground,
                 ),
                 actions = {
+                    if (!isPickerMode) {
+                        IconButton(onClick = { selectedTab = 5 }) {
+                            BadgedBox(
+                                badge = {
+                                    if (!isScanning && unthemedApps.isNotEmpty()) {
+                                        Badge {
+                                            Text(unthemedApps.size.toString())
+                                        }
+                                    }
+                                },
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.AutoAwesomeMosaic,
+                                    contentDescription = "Unthemed Apps",
+                                )
+                            }
+                        }
+                    }
                     IconButton(onClick = onTogglePreviewNight) {
                         Icon(
                             imageVector = if (previewNight) Icons.Default.LightMode else Icons.Default.DarkMode,
@@ -126,25 +146,19 @@ fun MainScreen(
                         selected = selectedTab == 2,
                         onClick = { selectedTab = 2 },
                         icon = { Icon(Icons.Default.Widgets, contentDescription = null) },
-                        label = { Text("Widgets") },
+                        label = { Text("Tiles") },
                     )
                     NavigationBarItem(
                         selected = selectedTab == 3,
                         onClick = { selectedTab = 3 },
-                        icon = {
-                            BadgedBox(
-                                badge = {
-                                    if (!isScanning && unthemedApps.isNotEmpty()) {
-                                        Badge {
-                                            Text(unthemedApps.size.toString())
-                                        }
-                                    }
-                                },
-                            ) {
-                                Icon(Icons.Default.AutoAwesomeMosaic, contentDescription = null)
-                            }
-                        },
-                        label = { Text("Unthemed") },
+                        icon = { Icon(Icons.Default.Wallpaper, contentDescription = null) },
+                        label = { Text("Walls") },
+                    )
+                    NavigationBarItem(
+                        selected = selectedTab == 4,
+                        onClick = { selectedTab = 4 },
+                        icon = { Icon(Icons.Default.Tune, contentDescription = null) },
+                        label = { Text("SysUI") },
                     )
                 }
             }
@@ -175,7 +189,7 @@ fun MainScreen(
                     previewNight = previewNight,
                     onShowMessage = showMessage,
                     onNavigateToWidgets = { selectedTab = 2 },
-                    onNavigateToUnthemed = { selectedTab = 3 },
+                    onNavigateToUnthemed = { selectedTab = 5 },
                 )
                 1 -> IconsTab(
                     packData = data,
@@ -188,7 +202,17 @@ fun MainScreen(
                     previewNight = previewNight,
                     onShowMessage = showMessage,
                 )
-                3 -> UnthemedTab(
+                3 -> WallpapersTab(
+                    previewNight = previewNight,
+                    onTogglePreviewNight = onTogglePreviewNight,
+                    onShowMessage = showMessage,
+                )
+                4 -> SystemUiTab(
+                    previewNight = previewNight,
+                    onTogglePreviewNight = onTogglePreviewNight,
+                    onShowMessage = showMessage,
+                )
+                5 -> UnthemedTab(
                     packData = data,
                     unthemedApps = unthemedApps,
                     isScanning = isScanning,

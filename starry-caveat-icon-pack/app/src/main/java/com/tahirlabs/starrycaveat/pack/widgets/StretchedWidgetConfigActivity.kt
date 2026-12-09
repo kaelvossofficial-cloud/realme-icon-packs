@@ -163,7 +163,14 @@ private fun ConfigScreen(
         val apps = PackRepository.listInstalledApps(context)
         packData = loaded
         installedApps = apps
-        selectedTile = loaded.stretchedTiles.firstOrNull { it.orientation == initialOrientation }
+        val pending = CustomWidgetPendingStore.getPending(context, initialOrientation)
+        val matchedPending = pending?.let { p ->
+            loaded.stretchedTiles.firstOrNull { it.drawableName == p.drawableName }
+        }
+        selectedTile = matchedPending ?: loaded.stretchedTiles.firstOrNull { it.orientation == initialOrientation }
+        if (pending != null && pending.targetPackage.isNotBlank()) {
+            selectedAppPkg = pending.targetPackage
+        }
     }
 
     Scaffold(

@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Starry Caveat Icon Pack</string>
     <string name="theme_title">Starry Caveat Icon Pack</string>
-    <string name="theme_description">167 hand-drawn Caveat Light &amp; Night icons plus Creative Stretched Mode tiles for Realme UI &amp; ColorOS.</string>
+    <string name="theme_description">167 hand-drawn Caveat Light &amp; Night icons, Creative Stretched Mode tiles, Auto Day/Night Wallpapers, and Custom System UI for Realme UI &amp; ColorOS.</string>
     <string name="theme_author">Tahir Labs</string>
     <string name="widget_clock_label">Starry Clock (1x2)</string>
     <string name="widget_files_label">Starry My Files (1x2)</string>
@@ -12,4 +12,13 @@
     <string name="widget_weather_label">Starry Weather (2x1)</string>
     <string name="widget_custom_1x2_label">Starry Custom Tile (1x2)</string>
     <string name="widget_custom_2x1_label">Starry Custom Tile (2x1)</string>
+    <string name="qs_auto_wallpaper">Starry Wallpaper Mode</string>
+    <string name="qs_torch">Starry Torch</string>
+    <string name="qs_dnd">Starry DND</string>
+    <string name="qs_focus">Starry Focus</string>
+    <string name="qs_eye_comfort">Eye Comfort</string>
+    <string name="qs_gt_mode">GT / Performance</string>
+    <string name="qs_screen_record">Screen Record</string>
+    <string name="volume_hud_service_label">Starry Caveat Volume HUD</string>
+    <string name="volume_hud_service_desc">Optional themed Starry Caveat Volume Panel overlay synced to Day/Night mode when pressing volume keys.</string>
 </resources>

@@ -5,6 +5,13 @@
     <uses-permission
         android:name="android.permission.QUERY_ALL_PACKAGES"
         tools:ignore="QueryAllPackagesPermission" />
+    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <queries>
         <intent>
@@ -245,5 +252,127 @@
                 android:name="android.appwidget.provider"
                 android:resource="@xml/widget_info_custom_2x1" />
         </receiver>
+
+        <receiver
+            android:name=".widgets.PinWidgetSuccessReceiver"
+            android:exported="false" />
+
+        <receiver
+            android:name=".wallpaper.ThemeChangeReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.CONFIGURATION_CHANGED" />
+                <action android:name="com.tahirlabs.liquidglass.ios.pack.ACTION_WALLPAPER_TICK" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".wallpaper.WallpaperSyncJobService"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <service
+            android:name=".wallpaper.AutoWallpaperForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="DayNightWallpaperObserver" />
+        </service>
+
+        <!-- 7 Quick Settings Tiles -->
+        <service
+            android:name=".systemui.AutoWallpaperTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qs_auto_wallpaper"
+            android:label="@string/qs_auto_wallpaper"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".systemui.TorchTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qs_torch"
+            android:label="@string/qs_torch"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".systemui.DndTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qs_dnd"
+            android:label="@string/qs_dnd"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".systemui.FocusTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qs_focus"
+            android:label="@string/qs_focus"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".systemui.EyeComfortTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qs_eye_comfort"
+            android:label="@string/qs_eye_comfort"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".systemui.GtModeTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qs_gt_mode"
+            android:label="@string/qs_gt_mode"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <service
+            android:name=".systemui.ScreenRecordTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_qs_screen_record"
+            android:label="@string/qs_screen_record"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <!-- Optional Themed Volume Panel HUD Accessibility Service -->
+        <service
+            android:name=".systemui.ThemedVolumeAccessibilityService"
+            android:exported="true"
+            android:label="@string/volume_hud_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_volume_config" />
+        </service>
     </application>
 </manifest>

@@ -186,28 +186,62 @@ fun ApplyTab(
                     Spacer(Modifier.height(8.dp))
                     Text(
                         text = "1. Long-press an empty space on your Realme home screen.\n" +
-                            "2. Tap Icons -> scroll right to Custom / Third-party packs -> select Liquid Glass iOS Icon Pack.\n" +
-                            "3. Realme UI squircle-clips the hard-cornered RGBA PNGs so any wallpaper shines through Clear Light or Smoked Dark Glass automatically.",
+                            "2. Tap Icons -> scroll right to Custom -> select Liquid Glass iOS Icon Pack.\n" +
+                            "3. Switched Dark <-> Light Mode and some icons stayed dark? Realme System Launcher caches bitmaps across mode toggles: tap 'Refresh Icon Cache' below -> Storage -> Clear Cache, or re-apply in Icons.",
                         style = MaterialTheme.typography.bodyMedium,
                     )
                     Spacer(Modifier.height(12.dp))
-                    Button(
-                        onClick = {
-                            val opened = runCatching {
-                                context.startActivity(Intent(Settings.ACTION_HOME_SETTINGS))
-                                true
-                            }.getOrElse {
-                                runCatching {
-                                    context.startActivity(Intent(Settings.ACTION_DISPLAY_SETTINGS))
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        Button(
+                            onClick = {
+                                val opened = runCatching {
+                                    context.startActivity(Intent(Settings.ACTION_HOME_SETTINGS))
+                                    true
+                                }.getOrElse {
+                                    runCatching {
+                                        context.startActivity(Intent(Settings.ACTION_DISPLAY_SETTINGS))
+                                        true
+                                    }.getOrDefault(false)
+                                }
+                                if (!opened) {
+                                    onShowMessage("Long-press home screen -> Icons -> Liquid Glass iOS Icon Pack")
+                                }
+                            },
+                            modifier = Modifier.weight(1f),
+                        ) {
+                            Text("Launcher Settings")
+                        }
+                        OutlinedButton(
+                            onClick = {
+                                val launcherPkgs = listOf(
+                                    "com.android.launcher",
+                                    "com.oppo.launcher",
+                                    "com.realme.launcher",
+                                )
+                                val targetPkg = launcherPkgs.firstOrNull {
+                                    PackRepository.isPackageInstalled(pm, it)
+                                } ?: "com.android.launcher"
+                                val opened = runCatching {
+                                    context.startActivity(
+                                        Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS).apply {
+                                            data = Uri.parse("package:$targetPkg")
+                                        },
+                                    )
                                     true
                                 }.getOrDefault(false)
-                            }
-                            if (!opened) {
-                                onShowMessage("Long-press home screen -> Icons -> Liquid Glass iOS Icon Pack")
-                            }
-                        },
-                    ) {
-                        Text("Open Launcher / Home Settings")
+                                if (opened) {
+                                    onShowMessage("Tap Storage usage -> Clear cache (or Force stop) to refresh Day/Night icons.")
+                                } else {
+                                    onShowMessage("Settings -> Apps -> App management -> System Launcher -> Storage -> Clear cache.")
+                                }
+                            },
+                            modifier = Modifier.weight(1f),
+                        ) {
+                            Text("Refresh Icon Cache")
+                        }
                     }
                 }
             }

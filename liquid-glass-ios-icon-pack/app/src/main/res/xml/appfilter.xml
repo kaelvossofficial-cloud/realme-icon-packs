@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <iconback img1="iconback" />
-    <iconmask img1="iconmask" />
     <iconupon img1="iconupon" />
-    <scale factor="0.72" />
+    <scale factor="0.68" />
 
     <!-- Acode -->
     <item component="ComponentInfo{com.foxdebug.acodefree/com.foxdebug.acodefree.MainActivity}" drawable="ic_acode" />
@@ -17,6 +16,7 @@
     <item component="ComponentInfo{com.oppo.market/com.oppo.market.MainActivity}" drawable="ic_app_market" />
     <!-- App Drawer / Apps -->
     <item component="ComponentInfo{com.tahirlabs.apps/com.tahirlabs.apps.MainActivity}" drawable="ic_apps" />
+    <item component="ComponentInfo{com.tahirlabs.starrycaveat.pack/com.tahirlabs.starrycaveat.pack.MainActivity}" drawable="ic_apps" />
     <!-- Google Arts & Culture -->
     <item component="ComponentInfo{com.google.android.apps.cultural/com.google.android.apps.cultural.activities.MainActivity}" drawable="ic_arts_and_culture" />
     <!-- Google Assistant -->
@@ -73,6 +73,7 @@
     <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.main.MainActivity}" drawable="ic_claude" />
     <!-- Clock -->
     <item component="ComponentInfo{com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.oplus.alarmclock/com.oplus.alarmclock.AlarmClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.oneplus.deskclock/com.oneplus.deskclock.DeskClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
@@ -91,6 +92,10 @@
     <!-- Microsoft Copilot -->
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.MainActivity}" drawable="ic_copilot" />
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.sapphire.app.MainActivity}" drawable="ic_copilot" />
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.sapphire.app.SapphireActivity}" drawable="ic_copilot" />
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.sapphire.app.LauncherActivity}" drawable="ic_copilot" />
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.SplashActivity}" drawable="ic_copilot" />
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.ui.MainActivity}" drawable="ic_copilot" />
     <!-- Copilot Legacy (Bing) -->
     <item component="ComponentInfo{com.microsoft.bing/com.microsoft.sapphire.app.MainActivity}" drawable="ic_copilot_legacy" />
     <item component="ComponentInfo{com.microsoft.bing/com.microsoft.clients.bing.app.MainActivity}" drawable="ic_copilot_legacy" />
@@ -108,7 +113,13 @@
     <item component="ComponentInfo{com.deepseek.chat/com.deepseek.chat.MainActivity}" drawable="ic_deepseek" />
     <!-- Dictionary -->
     <item component="ComponentInfo{com.merriamwebster/com.merriamwebster.MainActivity}" drawable="ic_dictionary" />
+    <item component="ComponentInfo{com.merriamwebster/com.merriamwebster.SplashActivity}" drawable="ic_dictionary" />
     <item component="ComponentInfo{com.dictionary/com.dictionary.SplashActivity}" drawable="ic_dictionary" />
+    <item component="ComponentInfo{com.dictionary/com.dictionary.MainActivity}" drawable="ic_dictionary" />
+    <item component="ComponentInfo{com.coloros.dictionary/com.coloros.dictionary.MainActivity}" drawable="ic_dictionary" />
+    <item component="ComponentInfo{com.oplus.dictionary/com.oplus.dictionary.MainActivity}" drawable="ic_dictionary" />
+    <item component="ComponentInfo{com.vocabulary.app/com.vocabulary.app.MainActivity}" drawable="ic_dictionary" />
+    <item component="ComponentInfo{livio.pack.lang.en_US/livio.pack.lang.en_US.Dictionary}" drawable="ic_dictionary" />
     <!-- Digital Wellbeing -->
     <item component="ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.settings.TopLevelSettingsActivity}" drawable="ic_digital_wellbeing" />
     <item component="ComponentInfo{com.oplus.digitalwellbeing/com.oplus.digitalwellbeing.MainActivity}" drawable="ic_digital_wellbeing" />
@@ -116,6 +127,11 @@
     <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity}" drawable="ic_docs" />
     <!-- Documents -->
     <item component="ComponentInfo{cn.wps.moffice_eng/cn.wps.moffice.documentmanager.PreStartActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{cn.wps.moffice_eng/cn.wps.moffice.main.local.home.PadHomeActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.google.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.google.android.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_documents" />
     <item component="ComponentInfo{com.tahirlabs.documents/com.tahirlabs.documents.MainActivity}" drawable="ic_documents" />
     <!-- Doodlewake -->
     <item component="ComponentInfo{com.locgoods.riseup/com.locgoods.riseup.MainActivity}" drawable="ic_doodlewake" />
@@ -216,6 +232,7 @@
     <!-- LinkedIn -->
     <item component="ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaunchActivity}" drawable="ic_linkedin" />
     <!-- Liquid Glass -->
+    <item component="ComponentInfo{com.tahirlabs.liquidglass.ios.pack/com.tahirlabs.liquidglass.ios.pack.MainActivity}" drawable="ic_liquid_glass_app" />
     <item component="ComponentInfo{com.liquidglass.app/com.liquidglass.app.MainActivity}" drawable="ic_liquid_glass_app" />
     <!-- Lovable -->
     <item component="ComponentInfo{dev.lovable.app/dev.lovable.app.MainActivity}" drawable="ic_lovable" />
@@ -253,8 +270,7 @@
     <item component="ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.Main}" drawable="ic_my_files" />
     <item component="ComponentInfo{com.oplus.filemanager/com.oplus.filemanager.Main}" drawable="ic_my_files" />
     <item component="ComponentInfo{com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity}" drawable="ic_my_files" />
-    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_my_files" />
-    <item component="ComponentInfo{com.google.android.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.MainActivity}" drawable="ic_my_files" />
     <!-- NASA -->
     <item component="ComponentInfo{gov.nasa/gov.nasa.MainActivity}" drawable="ic_nasa" />
     <!-- Netflix -->
@@ -328,9 +344,11 @@
     <item component="ComponentInfo{ru.iiec.pydroid3/ru.iiec.pydroid3.MainActivity}" drawable="ic_pydroid_3" />
     <!-- Qwen -->
     <item component="ComponentInfo{com.aliyun.tongyi/com.aliyun.tongyi.MainActivity}" drawable="ic_qwen" />
+    <item component="ComponentInfo{com.aliyun.tongyi/com.aliyun.tongyi.SplashActivity}" drawable="ic_qwen" />
     <item component="ComponentInfo{ai.qwen.app/ai.qwen.app.MainActivity}" drawable="ic_qwen" />
     <!-- Qwen Studio -->
     <item component="ComponentInfo{ai.qwenlm.chat.android/ai.qwenlm.chat.android.MainActivity}" drawable="ic_qwen_studio" />
+    <item component="ComponentInfo{ai.qwenlm.chat.android/ai.qwenlm.chat.android.SplashActivity}" drawable="ic_qwen_studio" />
     <item component="ComponentInfo{com.alibaba.qwen/com.alibaba.qwen.MainActivity}" drawable="ic_qwen_studio" />
     <!-- ReadEra -->
     <item component="ComponentInfo{org.readera/org.readera.MainActivity}" drawable="ic_readera" />
@@ -416,6 +434,8 @@
     <item component="ComponentInfo{org.wikipedia/org.wikipedia.main.MainActivity}" drawable="ic_wikipedia" />
     <!-- Windows App -->
     <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.HomeActivity}" drawable="ic_windows_app" />
+    <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.MainActivity}" drawable="ic_windows_app" />
+    <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.SplashActivity}" drawable="ic_windows_app" />
     <!-- X (Twitter) -->
     <item component="ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}" drawable="ic_x_twitter" />
 </resources>

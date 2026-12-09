@@ -104,14 +104,14 @@ fun UnthemedTab(
                     ) {
                         Icon(Icons.Default.Shield, contentDescription = null)
                         Text(
-                            text = "3-Layer Liquid Glass Fallback Active",
+                            text = "2-Layer Liquid Glass Frame Active",
                             style = MaterialTheme.typography.titleMedium,
                         )
                     }
                     Spacer(Modifier.height(6.dp))
                     Text(
                         text = "${packData.themedPackages.size} mapped packages · ${unthemedApps.size} installed unthemed apps detected. " +
-                            "New apps are wrapped in translucent glass plate + diagonal specular sheen (`iconback`/`iconmask`/`iconupon`).",
+                            "Unthemed icons are framed inside translucent glass plate + specular sheen (iconback + iconupon at 0.68 scale, keeping original app artwork intact).",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )

@@ -1,0 +1,34 @@
+{
+  "pairs": [
+    {
+      "id": "starry_village",
+      "name": "Starry Village (Van Gogh)",
+      "day_file": "wallpapers/starry_village/day.jpg",
+      "night_file": "wallpapers/starry_village/night.jpg",
+      "recommended_pack": "starry_caveat",
+      "day_accent": "#2E6FB8",
+      "night_accent": "#F2DFB2",
+      "description": "Sunlit Van Gogh hillside village in Day Mode, transitioning to Starry Night village in Night Mode."
+    },
+    {
+      "id": "celestial_tree",
+      "name": "Celestial Tree (Triptych)",
+      "day_file": "wallpapers/celestial_tree/day.jpg",
+      "night_file": "wallpapers/celestial_tree/night.jpg",
+      "recommended_pack": "both",
+      "day_accent": "#D98A4E",
+      "night_accent": "#6FA4E8",
+      "description": "Three-strip sunset/day/twilight tree on warm cream in Day Mode; crescent, Milky Way, and full moon in Night Mode."
+    },
+    {
+      "id": "deep_astronaut",
+      "name": "Deep Astronaut (Continue?)",
+      "day_file": "wallpapers/deep_astronaut/day.jpg",
+      "night_file": "wallpapers/deep_astronaut/night.jpg",
+      "recommended_pack": "liquid_glass",
+      "day_accent": "#48B8FF",
+      "night_accent": "#1E5AA8",
+      "description": "Sunlit underwater astronaut in Day Mode; dark abyss astronaut in Night Mode."
+    }
+  ]
+}

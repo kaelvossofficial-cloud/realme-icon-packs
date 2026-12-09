@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Theme version="1">
+    <Label value="Starry Caveat Icon Pack" />
+    <Wallpaper image="st_weather_2x1" />
+    <LockScreenWallpaper image="st_clock_1x2" />
+    <ThemePreview image="st_clock_1x2" />
+    <ThemePreviewWork image="st_my_files_1x2" />
+    <ThemePreviewMenu image="st_notes_realme_1x2" />
+    <DockMenuAppIcon selector="ic_fallback_generic" />
+</Theme>
