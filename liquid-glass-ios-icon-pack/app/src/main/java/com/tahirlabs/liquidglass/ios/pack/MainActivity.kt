@@ -20,8 +20,10 @@ class MainActivity : ComponentActivity() {
     private val pickerActions = setOf(
         "org.adw.launcher.icons.ACTION_PICK_ICON",
         "com.oppo.launcher.icons.ACTION_PICK_ICON",
+        "com.oplus.launcher.icons.ACTION_PICK_ICON",
         "com.realme.launcher.icons.ACTION_PICK_ICON",
         "net.oneplus.launcher.icons.ACTION_PICK_ICON",
+        "com.android.launcher.icons.ACTION_PICK_ICON",
         "com.phonemetra.turbo.launcher.icons.ACTION_PICK_ICON",
         Intent.ACTION_PICK,
         Intent.ACTION_GET_CONTENT,
@@ -29,6 +31,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        (application as? LiquidGlassApp)?.triggerDayNightSync(syncScheduler = true)
 
         val isPickerMode = intent?.action in pickerActions
 

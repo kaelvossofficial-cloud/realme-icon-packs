@@ -4,6 +4,7 @@ import android.appwidget.AppWidgetManager
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.stringPreferencesKey
@@ -19,6 +20,7 @@ import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.action.actionRunCallback
 import androidx.glance.appwidget.cornerRadius
 import androidx.glance.appwidget.provideContent
+import androidx.glance.appwidget.state.getAppWidgetState
 import androidx.glance.appwidget.state.updateAppWidgetState
 import androidx.glance.background
 import androidx.glance.currentState
@@ -28,10 +30,14 @@ import androidx.glance.layout.fillMaxSize
 import androidx.glance.state.GlanceStateDefinition
 import androidx.glance.state.PreferencesGlanceStateDefinition
 import com.tahirlabs.liquidglass.ios.pack.R
+import com.tahirlabs.liquidglass.ios.pack.data.PackRepository
+import com.tahirlabs.liquidglass.ios.pack.wallpaper.AutoWallpaperEngine
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 object CustomWidgetPrefsKeys {
     val DrawableName = stringPreferencesKey("st_drawable_name")
@@ -124,6 +130,23 @@ abstract class CustomGlassGlanceWidget(
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         val pendingFallback = CustomGlassPendingStore.getPending(context, orientation)
+        val storedPrefs = runCatching {
+            getAppWidgetState(context, PreferencesGlanceStateDefinition, id)
+        }.getOrNull()
+        val resolvedName = storedPrefs?.get(CustomWidgetPrefsKeys.DrawableName)
+            ?.takeIf { it.isNotBlank() }
+            ?: pendingFallback?.drawableName
+            ?: context.resources.getResourceEntryName(defaultDrawableRes)
+        val isNight = withContext(Dispatchers.IO) {
+            runCatching {
+                val settings = AutoWallpaperEngine.settingsFlow(context).first()
+                AutoWallpaperEngine.isNightModeNow(context, settings)
+            }.getOrDefault(false)
+        }
+        val modeBitmap = withContext(Dispatchers.IO) {
+            PackRepository.loadDrawableBitmapForMode(context, resolvedName, isNight, maxDimPx = 420)
+        }
+
         provideContent {
             val prefs = currentState<Preferences>()
             val drawableName = prefs[CustomWidgetPrefsKeys.DrawableName] ?: pendingFallback?.drawableName
@@ -145,6 +168,12 @@ abstract class CustomGlassGlanceWidget(
                 defaultDrawableRes
             }
 
+            val finalBitmap = if (drawableName.isNullOrBlank() || drawableName == resolvedName) {
+                modeBitmap
+            } else {
+                PackRepository.loadDrawableBitmapForMode(context, drawableName, isNight, maxDimPx = 420)
+            }
+
             val params = actionParametersOf(
                 WidgetActionKeys.CandidatePackages to targetPackage,
             )
@@ -153,11 +182,11 @@ abstract class CustomGlassGlanceWidget(
                 modifier = GlanceModifier
                     .fillMaxSize()
                     .cornerRadius(28.dp)
-                    .background(ImageProvider(R.drawable.bg_glass_widget_frost))
+                    .background(Color(if (isNight) 0x330A1324 else 0x22FFFFFF))
                     .clickable(actionRunCallback<LaunchTargetAppAction>(params)),
             ) {
                 Image(
-                    provider = ImageProvider(resId),
+                    provider = finalBitmap?.let { ImageProvider(it) } ?: ImageProvider(resId),
                     contentDescription = label,
                     contentScale = ContentScale.Crop,
                     modifier = GlanceModifier

@@ -19,6 +19,11 @@ import androidx.glance.layout.Box
 import androidx.glance.layout.ContentScale
 import androidx.glance.layout.fillMaxSize
 import com.tahirlabs.starrycaveat.pack.MainActivity
+import com.tahirlabs.starrycaveat.pack.data.PackRepository
+import com.tahirlabs.starrycaveat.pack.wallpaper.AutoWallpaperEngine
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.withContext
 
 object WidgetActionKeys {
     val CandidatePackages = ActionParameters.Key<String>("candidate_packages")
@@ -35,6 +40,14 @@ abstract class StarryStretchedGlanceWidget(
 ) : GlanceAppWidget() {
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
+        val modeBitmap = withContext(Dispatchers.IO) {
+            runCatching {
+                val settings = AutoWallpaperEngine.settingsFlow(context).first()
+                val isNight = AutoWallpaperEngine.isNightModeNow(context, settings)
+                val entryName = context.resources.getResourceEntryName(drawableResId)
+                PackRepository.loadDrawableBitmapForMode(context, entryName, isNight, maxDimPx = 420)
+            }.getOrNull()
+        }
         val params = actionParametersOf(
             WidgetActionKeys.CandidatePackages to candidatePackages.joinToString(","),
             WidgetActionKeys.FallbackAction to (fallbackAction ?: ""),
@@ -48,7 +61,7 @@ abstract class StarryStretchedGlanceWidget(
                     .clickable(actionRunCallback<LaunchTargetAppAction>(params)),
             ) {
                 Image(
-                    provider = ImageProvider(drawableResId),
+                    provider = modeBitmap?.let { ImageProvider(it) } ?: ImageProvider(drawableResId),
                     contentDescription = label,
                     contentScale = ContentScale.Crop,
                     modifier = GlanceModifier

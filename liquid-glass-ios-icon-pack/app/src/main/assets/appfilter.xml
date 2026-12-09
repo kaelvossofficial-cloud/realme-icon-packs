@@ -9,11 +9,16 @@
     <item component="ComponentInfo{com.foxdebug.acode/com.foxdebug.acode.MainActivity}" drawable="ic_acode" />
     <!-- Google AI Studio -->
     <item component="ComponentInfo{com.google.android.apps.aistudio/com.google.android.apps.aistudio.MainActivity}" drawable="ic_ai_studio" />
+    <item component="ComponentInfo{com.google.android.apps.aistudio/com.google.android.apps.aistudio.SplashActivity}" drawable="ic_ai_studio" />
+    <item component="ComponentInfo{com.mynimalistic.aistudio/com.mynimalistic.aistudio.MainActivity}" drawable="ic_ai_studio" />
     <!-- Amazon Shopping -->
     <item component="ComponentInfo{com.amazon.mShop.android.shopping/com.amazon.mShop.home.HomeActivity}" drawable="ic_amazon_shopping" />
     <!-- App Market -->
     <item component="ComponentInfo{com.heytap.market/com.heytap.market.MainActivity}" drawable="ic_app_market" />
+    <item component="ComponentInfo{com.heytap.market/com.oppo.cdo.card.main.ui.MainActivity}" drawable="ic_app_market" />
+    <item component="ComponentInfo{com.heytap.market/com.heytap.cdo.client.MainActivity}" drawable="ic_app_market" />
     <item component="ComponentInfo{com.oppo.market/com.oppo.market.MainActivity}" drawable="ic_app_market" />
+    <item component="ComponentInfo{com.oplus.market/com.oplus.market.MainActivity}" drawable="ic_app_market" />
     <!-- App Drawer / Apps -->
     <item component="ComponentInfo{com.tahirlabs.apps/com.tahirlabs.apps.MainActivity}" drawable="ic_apps" />
     <item component="ComponentInfo{com.tahirlabs.starrycaveat.pack/com.tahirlabs.starrycaveat.pack.MainActivity}" drawable="ic_apps" />
@@ -73,27 +78,43 @@
     <item component="ComponentInfo{com.anthropic.claude/com.anthropic.claude.main.MainActivity}" drawable="ic_claude" />
     <!-- Clock -->
     <item component="ComponentInfo{com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.coloros.alarmclock/com.coloros.alarmclock.AlarmClockActivity}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.coloros.alarmclock/com.coloros.alarmclock.MainActivity}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.coloros.alarmclock/com.oppo.alarmclock.AlarmClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.oplus.alarmclock/com.oplus.alarmclock.AlarmClock}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.oplus.alarmclock/com.oplus.alarmclock.AlarmClockActivity}" drawable="ic_clock" />
     <item component="ComponentInfo{com.oneplus.deskclock/com.oneplus.deskclock.DeskClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
     <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="ic_clock" />
     <!-- Clone Phone -->
     <item component="ComponentInfo{com.coloros.backuprestore/com.coloros.backuprestore.activity.BootActivity}" drawable="ic_clone_phone" />
+    <item component="ComponentInfo{com.coloros.backuprestore/com.coloros.backuprestore.activity.MainActivity}" drawable="ic_clone_phone" />
+    <item component="ComponentInfo{com.coloros.backuprestore/com.coloros.backuprestore.activity.SplashActivity}" drawable="ic_clone_phone" />
+    <item component="ComponentInfo{com.oplus.backuprestore/com.oplus.backuprestore.activity.BootActivity}" drawable="ic_clone_phone" />
     <item component="ComponentInfo{com.oneplus.backuprestore/com.oneplus.backuprestore.activity.BootActivity}" drawable="ic_clone_phone" />
     <!-- Compass -->
     <item component="ComponentInfo{com.coloros.compass2/com.coloros.compass2.CompassActivity}" drawable="ic_compass" />
+    <item component="ComponentInfo{com.coloros.compass2/com.coloros.compass.flat.FlatCompassActivity}" drawable="ic_compass" />
     <item component="ComponentInfo{com.coloros.compass/com.coloros.compass.CompassActivity}" drawable="ic_compass" />
+    <item component="ComponentInfo{com.oplus.compass2/com.oplus.compass2.CompassActivity}" drawable="ic_compass" />
+    <item component="ComponentInfo{com.oplus.compass/com.oplus.compass.CompassActivity}" drawable="ic_compass" />
     <!-- Google Contacts -->
     <item component="ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_google" />
     <!-- Realme Contacts -->
     <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_realme" />
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.DialtactsActivity}" drawable="ic_contacts_realme" />
     <item component="ComponentInfo{com.coloros.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_realme" />
+    <item component="ComponentInfo{com.coloros.contacts/com.coloros.contacts.activities.PeopleActivity}" drawable="ic_contacts_realme" />
     <item component="ComponentInfo{com.oplus.contacts/com.android.contacts.activities.PeopleActivity}" drawable="ic_contacts_realme" />
+    <item component="ComponentInfo{com.oplus.contacts/com.oplus.contacts.activities.PeopleActivity}" drawable="ic_contacts_realme" />
     <!-- Microsoft Copilot -->
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.MainActivity}" drawable="ic_copilot" />
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.main.MainActivity}" drawable="ic_copilot" />
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.LauncherActivity}" drawable="ic_copilot" />
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.sapphire.app.MainActivity}" drawable="ic_copilot" />
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.sapphire.app.SapphireActivity}" drawable="ic_copilot" />
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.sapphire.app.LauncherActivity}" drawable="ic_copilot" />
+    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.sapphire.app.SplashActivity}" drawable="ic_copilot" />
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.SplashActivity}" drawable="ic_copilot" />
     <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.ui.MainActivity}" drawable="ic_copilot" />
     <!-- Copilot Legacy (Bing) -->
@@ -111,6 +132,7 @@
     <item component="ComponentInfo{com.dawnproof.app/com.dawnproof.app.MainActivity}" drawable="ic_dawnproof" />
     <!-- DeepSeek -->
     <item component="ComponentInfo{com.deepseek.chat/com.deepseek.chat.MainActivity}" drawable="ic_deepseek" />
+    <item component="ComponentInfo{com.deepseek.chat/com.deepseek.chat.SplashActivity}" drawable="ic_deepseek" />
     <!-- Dictionary -->
     <item component="ComponentInfo{com.merriamwebster/com.merriamwebster.MainActivity}" drawable="ic_dictionary" />
     <item component="ComponentInfo{com.merriamwebster/com.merriamwebster.SplashActivity}" drawable="ic_dictionary" />
@@ -130,8 +152,13 @@
     <item component="ComponentInfo{cn.wps.moffice_eng/cn.wps.moffice.main.local.home.PadHomeActivity}" drawable="ic_documents" />
     <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_documents" />
     <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.files.LauncherActivity}" drawable="ic_documents" />
     <item component="ComponentInfo{com.google.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_documents" />
     <item component="ComponentInfo{com.google.android.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.google.android.documentsui/com.android.documentsui.files.LauncherActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.coloros.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.coloros.documentsui/com.android.documentsui.LauncherActivity}" drawable="ic_documents" />
+    <item component="ComponentInfo{com.oplus.documentsui/com.android.documentsui.files.FilesActivity}" drawable="ic_documents" />
     <item component="ComponentInfo{com.tahirlabs.documents/com.tahirlabs.documents.MainActivity}" drawable="ic_documents" />
     <!-- Doodlewake -->
     <item component="ComponentInfo{com.locgoods.riseup/com.locgoods.riseup.MainActivity}" drawable="ic_doodlewake" />
@@ -268,9 +295,11 @@
     <item component="ComponentInfo{com.coloros.music/com.coloros.music.MainActivity}" drawable="ic_music_vinyl" />
     <!-- Realme My Files -->
     <item component="ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.Main}" drawable="ic_my_files" />
-    <item component="ComponentInfo{com.oplus.filemanager/com.oplus.filemanager.Main}" drawable="ic_my_files" />
-    <item component="ComponentInfo{com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity}" drawable="ic_my_files" />
     <item component="ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.MainActivity}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.main.MainActivity}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.oplus.filemanager/com.oplus.filemanager.Main}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.oplus.filemanager/com.oplus.filemanager.main.MainActivity}" drawable="ic_my_files" />
+    <item component="ComponentInfo{com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity}" drawable="ic_my_files" />
     <!-- NASA -->
     <item component="ComponentInfo{gov.nasa/gov.nasa.MainActivity}" drawable="ic_nasa" />
     <!-- Netflix -->
@@ -322,9 +351,13 @@
     <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}" drawable="ic_photos_google" />
     <!-- Realme Photos -->
     <item component="ComponentInfo{com.coloros.gallery3d/com.oppo.gallery3d.app.Gallery}" drawable="ic_photos_realme" />
+    <item component="ComponentInfo{com.coloros.gallery3d/com.oppo.gallery3d.app.GalleryActivity}" drawable="ic_photos_realme" />
     <item component="ComponentInfo{com.coloros.gallery3d/com.coloros.gallery3d.app.Gallery}" drawable="ic_photos_realme" />
+    <item component="ComponentInfo{com.coloros.gallery3d/com.coloros.gallery3d.app.GalleryActivity}" drawable="ic_photos_realme" />
     <item component="ComponentInfo{com.oplus.gallery3d/com.oplus.gallery3d.app.Gallery}" drawable="ic_photos_realme" />
+    <item component="ComponentInfo{com.oplus.gallery3d/com.oplus.gallery3d.app.GalleryActivity}" drawable="ic_photos_realme" />
     <item component="ComponentInfo{com.oneplus.gallery/com.oneplus.gallery.OPGalleryActivity}" drawable="ic_photos_realme" />
+    <item component="ComponentInfo{com.oneplus.gallery/com.oneplus.gallery.OPGalleryMainActivity}" drawable="ic_photos_realme" />
     <!-- Pinterest -->
     <item component="ComponentInfo{com.pinterest/com.pinterest.activity.PinterestActivity}" drawable="ic_pinterest" />
     <!-- PixelLab -->
@@ -345,7 +378,11 @@
     <!-- Qwen -->
     <item component="ComponentInfo{com.aliyun.tongyi/com.aliyun.tongyi.MainActivity}" drawable="ic_qwen" />
     <item component="ComponentInfo{com.aliyun.tongyi/com.aliyun.tongyi.SplashActivity}" drawable="ic_qwen" />
+    <item component="ComponentInfo{com.tongyi.intl/com.tongyi.intl.MainActivity}" drawable="ic_qwen" />
+    <item component="ComponentInfo{com.tongyi.intl/com.tongyi.intl.SplashActivity}" drawable="ic_qwen" />
+    <item component="ComponentInfo{com.tongyi.intl/com.alibaba.tongyi.MainActivity}" drawable="ic_qwen" />
     <item component="ComponentInfo{ai.qwen.app/ai.qwen.app.MainActivity}" drawable="ic_qwen" />
+    <item component="ComponentInfo{com.qwen2dot5max.qwenaibot/com.qwen2dot5max.qwenaibot.MainActivity}" drawable="ic_qwen" />
     <!-- Qwen Studio -->
     <item component="ComponentInfo{ai.qwenlm.chat.android/ai.qwenlm.chat.android.MainActivity}" drawable="ic_qwen_studio" />
     <item component="ComponentInfo{ai.qwenlm.chat.android/ai.qwenlm.chat.android.SplashActivity}" drawable="ic_qwen_studio" />
@@ -355,6 +392,9 @@
     <item component="ComponentInfo{org.readera.premium/org.readera.MainActivity}" drawable="ic_readera" />
     <!-- Recorder -->
     <item component="ComponentInfo{com.coloros.soundrecorder/com.coloros.soundrecorder.SoundRecorder}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.coloros.soundrecorder/oppo.multimedia.soundrecorder.RecorderActivity}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.coloros.soundrecorder/com.coloros.soundrecorder.RecorderActivity}" drawable="ic_recorder" />
+    <item component="ComponentInfo{com.oplus.soundrecorder/com.oplus.soundrecorder.RecorderActivity}" drawable="ic_recorder" />
     <item component="ComponentInfo{com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder}" drawable="ic_recorder" />
     <item component="ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.MainActivity}" drawable="ic_recorder" />
     <!-- Reddit -->
@@ -436,6 +476,8 @@
     <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.HomeActivity}" drawable="ic_windows_app" />
     <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.MainActivity}" drawable="ic_windows_app" />
     <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.SplashActivity}" drawable="ic_windows_app" />
+    <item component="ComponentInfo{com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.LauncherActivity}" drawable="ic_windows_app" />
+    <item component="ComponentInfo{com.microsoft.rdc.androidx.beta/com.microsoft.rdc.ui.activities.HomeActivity}" drawable="ic_windows_app" />
     <!-- X (Twitter) -->
     <item component="ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}" drawable="ic_x_twitter" />
 </resources>

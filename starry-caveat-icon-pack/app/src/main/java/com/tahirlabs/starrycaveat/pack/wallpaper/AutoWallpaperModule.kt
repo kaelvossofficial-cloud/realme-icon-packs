@@ -419,6 +419,7 @@ class WallpaperSyncJobService : JobService() {
         CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
             runCatching {
                 AutoWallpaperEngine.applyWallpaperIfNeeded(applicationContext, force = false)
+                AutoWallpaperEngine.refreshAllWidgets(applicationContext)
             }
             jobFinished(params, false)
         }
@@ -459,7 +460,10 @@ class AutoWallpaperForegroundService : Service() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         scope.launch {
-            runCatching { AutoWallpaperEngine.applyWallpaperIfNeeded(applicationContext, force = false) }
+            runCatching {
+                AutoWallpaperEngine.applyWallpaperIfNeeded(applicationContext, force = false)
+                AutoWallpaperEngine.refreshAllWidgets(applicationContext)
+            }
         }
         return START_STICKY
     }

@@ -6,14 +6,14 @@ Android icon pack projects & installable APKs for Realme UI / ColorOS and custom
 
 Click a link below to download the installable APK directly:
 
-- **[LiquidGlassIosIconPack-v1.1.0.apk](https://github.com/kaelvossofficial-cloud/realme-icon-packs/raw/main/releases/LiquidGlassIosIconPack-v1.1.0.apk)**
-  - 167 Day + 167 Night `1x1` icons (fixed `appfilter.xml` masking & expanded app mappings)
-  - 167 Day + 167 Night stretched `1x2` / `2x1` tiles (fixed 1-tap Custom `1x2` / `2x1` pinning)
-  - **New System UI & Auto Day/Night Wallpapers add-on**: 3 dual-state wallpaper pairs (`Starry Village`, `Celestial Tree`, `Deep Astronaut`), 7 Quick Settings `TileService`s, and optional Liquid Glass Volume Panel HUD
-- **[StarryCaveatIconPack-v2.2.0.apk](https://github.com/kaelvossofficial-cloud/realme-icon-packs/raw/main/releases/StarryCaveatIconPack-v2.2.0.apk)**
-  - 167 Day + 167 Night `1x1` icons (fixed `appfilter.xml` masking & expanded app mappings)
-  - 167 Day + 167 Night stretched `1x2` / `2x1` tiles (fixed 1-tap Custom `1x2` / `2x1` pinning)
-  - **New System UI & Auto Day/Night Wallpapers add-on**: 3 dual-state wallpaper pairs, 7 Quick Settings `TileService`s, and optional Starry Caveat Volume Panel HUD
+- **[LiquidGlassIosIconPack-v1.2.0.apk](https://github.com/kaelvossofficial-cloud/realme-icon-packs/raw/main/releases/LiquidGlassIosIconPack-v1.2.0.apk)**
+  - 167 Day + 167 Night `1x1` icons (**transparent `iconmask.png`**, **309** `appfilter.xml` mappings for ColorOS/Realme system apps, Qwen `com.tongyi.intl`, Copilot, Documents, AI Studio, and Windows App)
+  - 167 Day + 167 Night stretched `1x2` / `2x1` tiles (**Night-mode synced Glance widget bitmaps** + 1-tap Custom `1x2` / `2x1` pinning)
+  - **System UI & Auto Day/Night Sync**: `LiquidGlassApp` (`ComponentCallbacks2` + runtime configuration receiver + JobScheduler widget refresh) + `com.oplus.launcher` / `com.realme.launcher` picker & theme filters
+- **[StarryCaveatIconPack-v2.3.0.apk](https://github.com/kaelvossofficial-cloud/realme-icon-packs/raw/main/releases/StarryCaveatIconPack-v2.3.0.apk)**
+  - 167 Day + 167 Night `1x1` icons (**transparent `iconmask.png`**, **309** `appfilter.xml` mappings for ColorOS/Realme system apps, Qwen `com.tongyi.intl`, Copilot, Documents, AI Studio, and Windows App)
+  - 167 Day + 167 Night stretched `1x2` / `2x1` tiles (**Night-mode synced Glance widget bitmaps** + 1-tap Custom `1x2` / `2x1` pinning)
+  - **System UI & Auto Day/Night Sync**: `StarryCaveatApp` (`ComponentCallbacks2` + runtime configuration receiver + JobScheduler widget refresh) + `com.oplus.launcher` / `com.realme.launcher` picker & theme filters
 
 ## Repository Structure
 

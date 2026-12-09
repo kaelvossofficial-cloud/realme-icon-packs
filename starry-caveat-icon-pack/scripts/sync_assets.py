@@ -71,11 +71,13 @@ def copy_png_assets(manifest: dict):
         res_name = to_drawable_name(src.stem)
         shutil.copy2(src, NIGHT_NODPI_DIR / f"{res_name}.png")
 
-    # Layer 1 Fallback Templates
+    # Layer 1 Fallback Templates (use 100% transparent iconmask so ColorOS never erases centers)
     tpl = P1 / "new_app_templates"
     shutil.copy2(tpl / "iconback_light.png", NODPI_DIR / "iconback.png")
     shutil.copy2(tpl / "iconback_night.png", NIGHT_NODPI_DIR / "iconback.png")
-    shutil.copy2(tpl / "iconmask.png", NODPI_DIR / "iconmask.png")
+    transparent_mask = Image.new("RGBA", (128, 128), (0, 0, 0, 0))
+    transparent_mask.save(NODPI_DIR / "iconmask.png", "PNG")
+    transparent_mask.save(NIGHT_NODPI_DIR / "iconmask.png", "PNG")
     shutil.copy2(tpl / "iconupon_light.png", NODPI_DIR / "iconupon.png")
     shutil.copy2(tpl / "iconupon_night.png", NIGHT_NODPI_DIR / "iconupon.png")
 
@@ -243,8 +245,11 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.android.contacts/com.android.contacts.activities.PeopleActivity",
+            "com.android.contacts/com.android.contacts.activities.DialtactsActivity",
             "com.coloros.contacts/com.android.contacts.activities.PeopleActivity",
+            "com.coloros.contacts/com.coloros.contacts.activities.PeopleActivity",
             "com.oplus.contacts/com.android.contacts.activities.PeopleActivity",
+            "com.oplus.contacts/com.oplus.contacts.activities.PeopleActivity",
         ],
     ),
     "copilot": (
@@ -252,9 +257,12 @@ APP_MAPPINGS = {
         "AI & Assistants",
         [
             "com.microsoft.copilot/com.microsoft.copilot.MainActivity",
+            "com.microsoft.copilot/com.microsoft.copilot.main.MainActivity",
+            "com.microsoft.copilot/com.microsoft.copilot.LauncherActivity",
             "com.microsoft.copilot/com.microsoft.sapphire.app.MainActivity",
             "com.microsoft.copilot/com.microsoft.sapphire.app.SapphireActivity",
             "com.microsoft.copilot/com.microsoft.sapphire.app.LauncherActivity",
+            "com.microsoft.copilot/com.microsoft.sapphire.app.SplashActivity",
             "com.microsoft.copilot/com.microsoft.copilot.SplashActivity",
             "com.microsoft.copilot/com.microsoft.copilot.ui.MainActivity",
         ],
@@ -330,9 +338,13 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.coloros.gallery3d/com.oppo.gallery3d.app.Gallery",
+            "com.coloros.gallery3d/com.oppo.gallery3d.app.GalleryActivity",
             "com.coloros.gallery3d/com.coloros.gallery3d.app.Gallery",
+            "com.coloros.gallery3d/com.coloros.gallery3d.app.GalleryActivity",
             "com.oplus.gallery3d/com.oplus.gallery3d.app.Gallery",
+            "com.oplus.gallery3d/com.oplus.gallery3d.app.GalleryActivity",
             "com.oneplus.gallery/com.oneplus.gallery.OPGalleryActivity",
+            "com.oneplus.gallery/com.oneplus.gallery.OPGalleryMainActivity",
         ],
     ),
     "payoneer": (
@@ -357,7 +369,11 @@ APP_MAPPINGS = {
         [
             "com.aliyun.tongyi/com.aliyun.tongyi.MainActivity",
             "com.aliyun.tongyi/com.aliyun.tongyi.SplashActivity",
+            "com.tongyi.intl/com.tongyi.intl.MainActivity",
+            "com.tongyi.intl/com.tongyi.intl.SplashActivity",
+            "com.tongyi.intl/com.alibaba.tongyi.MainActivity",
             "ai.qwen.app/ai.qwen.app.MainActivity",
+            "com.qwen2dot5max.qwenaibot/com.qwen2dot5max.qwenaibot.MainActivity",
         ],
     ),
     "qwen_studio": (
@@ -397,9 +413,11 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.coloros.filemanager/com.coloros.filemanager.Main",
-            "com.oplus.filemanager/com.oplus.filemanager.Main",
-            "com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity",
             "com.coloros.filemanager/com.coloros.filemanager.MainActivity",
+            "com.coloros.filemanager/com.coloros.filemanager.main.MainActivity",
+            "com.oplus.filemanager/com.oplus.filemanager.Main",
+            "com.oplus.filemanager/com.oplus.filemanager.main.MainActivity",
+            "com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity",
         ],
     ),
     "camera": (
@@ -451,7 +469,10 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.heytap.market/com.heytap.market.MainActivity",
+            "com.heytap.market/com.oppo.cdo.card.main.ui.MainActivity",
+            "com.heytap.market/com.heytap.cdo.client.MainActivity",
             "com.oppo.market/com.oppo.market.MainActivity",
+            "com.oplus.market/com.oplus.market.MainActivity",
         ],
     ),
     "apps": (
@@ -486,7 +507,11 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock",
+            "com.coloros.alarmclock/com.coloros.alarmclock.AlarmClockActivity",
+            "com.coloros.alarmclock/com.coloros.alarmclock.MainActivity",
+            "com.coloros.alarmclock/com.oppo.alarmclock.AlarmClock",
             "com.oplus.alarmclock/com.oplus.alarmclock.AlarmClock",
+            "com.oplus.alarmclock/com.oplus.alarmclock.AlarmClockActivity",
             "com.oneplus.deskclock/com.oneplus.deskclock.DeskClock",
             "com.google.android.deskclock/com.android.deskclock.DeskClock",
             "com.android.deskclock/com.android.deskclock.DeskClock",
@@ -497,6 +522,9 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.coloros.backuprestore/com.coloros.backuprestore.activity.BootActivity",
+            "com.coloros.backuprestore/com.coloros.backuprestore.activity.MainActivity",
+            "com.coloros.backuprestore/com.coloros.backuprestore.activity.SplashActivity",
+            "com.oplus.backuprestore/com.oplus.backuprestore.activity.BootActivity",
             "com.oneplus.backuprestore/com.oneplus.backuprestore.activity.BootActivity",
         ],
     ),
@@ -505,7 +533,10 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.coloros.compass2/com.coloros.compass2.CompassActivity",
+            "com.coloros.compass2/com.coloros.compass.flat.FlatCompassActivity",
             "com.coloros.compass/com.coloros.compass.CompassActivity",
+            "com.oplus.compass2/com.oplus.compass2.CompassActivity",
+            "com.oplus.compass/com.oplus.compass.CompassActivity",
         ],
     ),
     "documents": (
@@ -516,8 +547,13 @@ APP_MAPPINGS = {
             "cn.wps.moffice_eng/cn.wps.moffice.main.local.home.PadHomeActivity",
             "com.android.documentsui/com.android.documentsui.LauncherActivity",
             "com.android.documentsui/com.android.documentsui.files.FilesActivity",
+            "com.android.documentsui/com.android.documentsui.files.LauncherActivity",
             "com.google.android.documentsui/com.android.documentsui.LauncherActivity",
             "com.google.android.documentsui/com.android.documentsui.files.FilesActivity",
+            "com.google.android.documentsui/com.android.documentsui.files.LauncherActivity",
+            "com.coloros.documentsui/com.android.documentsui.files.FilesActivity",
+            "com.coloros.documentsui/com.android.documentsui.LauncherActivity",
+            "com.oplus.documentsui/com.android.documentsui.files.FilesActivity",
             "com.tahirlabs.documents/com.tahirlabs.documents.MainActivity",
         ],
     ),
@@ -561,6 +597,9 @@ APP_MAPPINGS = {
         "Realme & System",
         [
             "com.coloros.soundrecorder/com.coloros.soundrecorder.SoundRecorder",
+            "com.coloros.soundrecorder/oppo.multimedia.soundrecorder.RecorderActivity",
+            "com.coloros.soundrecorder/com.coloros.soundrecorder.RecorderActivity",
+            "com.oplus.soundrecorder/com.oplus.soundrecorder.RecorderActivity",
             "com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder",
             "com.google.android.apps.recorder/com.google.android.apps.recorder.ui.MainActivity",
         ],
@@ -780,7 +819,11 @@ APP_MAPPINGS = {
     "ai_studio": (
         "Google AI Studio",
         "AI & Assistants",
-        ["com.google.android.apps.aistudio/com.google.android.apps.aistudio.MainActivity"],
+        [
+            "com.google.android.apps.aistudio/com.google.android.apps.aistudio.MainActivity",
+            "com.google.android.apps.aistudio/com.google.android.apps.aistudio.SplashActivity",
+            "com.mynimalistic.aistudio/com.mynimalistic.aistudio.MainActivity",
+        ],
     ),
     "chatgpt": (
         "ChatGPT",
@@ -795,7 +838,10 @@ APP_MAPPINGS = {
     "deepseek": (
         "DeepSeek",
         "AI & Assistants",
-        ["com.deepseek.chat/com.deepseek.chat.MainActivity"],
+        [
+            "com.deepseek.chat/com.deepseek.chat.MainActivity",
+            "com.deepseek.chat/com.deepseek.chat.SplashActivity",
+        ],
     ),
     "edge_gallery": (
         "Google AI Edge Gallery",
@@ -1203,6 +1249,8 @@ APP_MAPPINGS = {
             "com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.HomeActivity",
             "com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.MainActivity",
             "com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.SplashActivity",
+            "com.microsoft.rdc.androidx/com.microsoft.rdc.ui.activities.LauncherActivity",
+            "com.microsoft.rdc.androidx.beta/com.microsoft.rdc.ui.activities.HomeActivity",
         ],
     ),
 
@@ -1501,10 +1549,9 @@ def verify_all(manifest: dict):
         assert st_name in nodpi_files, f"Missing light stretched: {st_name}"
         assert st_name in night_files, f"Missing night stretched: {st_name}"
 
-    for tpl_name in ["iconback", "iconupon"]:
+    for tpl_name in ["iconback", "iconupon", "iconmask"]:
         assert tpl_name in nodpi_files, f"Missing light {tpl_name}"
         assert tpl_name in night_files, f"Missing night {tpl_name}"
-    assert "iconmask" in nodpi_files
 
     # Parse all generated XMLs and cross-check drawable references
     for xml_path in sorted(XML_DIR.glob("*.xml")):

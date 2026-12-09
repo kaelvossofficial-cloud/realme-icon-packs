@@ -85,11 +85,13 @@ def copy_png_assets_and_enrich_manifest(manifest: dict) -> dict:
     for src in night_1x1:
         shutil.copy2(src, NIGHT_NODPI_DIR / f"{to_drawable_name(src.stem)}.png")
 
-    # Layer 1 Fallback Templates
+    # Layer 1 Fallback Templates (use 100% transparent iconmask so ColorOS never erases centers)
     tpl = P1 / "new_app_templates"
     shutil.copy2(tpl / "iconback_light.png", NODPI_DIR / "iconback.png")
     shutil.copy2(tpl / "iconback_night.png", NIGHT_NODPI_DIR / "iconback.png")
-    shutil.copy2(tpl / "iconmask.png", NODPI_DIR / "iconmask.png")
+    transparent_mask = Image.new("RGBA", (128, 128), (0, 0, 0, 0))
+    transparent_mask.save(NODPI_DIR / "iconmask.png", "PNG")
+    transparent_mask.save(NIGHT_NODPI_DIR / "iconmask.png", "PNG")
     shutil.copy2(tpl / "iconupon_light.png", NODPI_DIR / "iconupon.png")
     shutil.copy2(tpl / "iconupon_night.png", NIGHT_NODPI_DIR / "iconupon.png")
 
@@ -471,9 +473,8 @@ def verify_all(manifest: dict):
         assert st_name in nodpi_files, f"Missing light stretched: {st_name}"
         assert st_name in night_files, f"Missing night stretched: {st_name}"
 
-    for tpl in ["iconback", "iconupon"]:
+    for tpl in ["iconback", "iconupon", "iconmask"]:
         assert tpl in nodpi_files and tpl in night_files
-    assert "iconmask" in nodpi_files
     assert "wallpaper_preview_hero" in nodpi_files
 
     for xml_path in sorted(XML_DIR.glob("*.xml")):
